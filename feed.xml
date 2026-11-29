@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Daily News Brief</title>
+    <link>https://alfduck77.github.io/briefing-feed/</link>
+    <language>en-us</language>
+    <description>A private daily news briefing: markets, higher education, AI, the Royals and the Chiefs.</description>
+    <itunes:author>Daily News Brief</itunes:author>
+    <itunes:image href="https://alfduck77.github.io/briefing-feed/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <lastBuildDate>Sun, 29 Nov 2026 16:52:11 +0000</lastBuildDate>
+    <item>
+      <title>Daily News Briefing: Sunday, November 29, 2026</title>
+      <description>Good morning. Here is what matters on this Thanksgiving weekend Sunday. Wall Street finished its best week since April 2025 on Friday. The S&amp;P 500 jumped 5.6 percent as AI and chip stocks bounced back, but November is still a losing month going into Monday&#x27;s final session. Behind that rally, a hot October inflation report has markets pricing a near-certain Federal Reserve rate hike on December 9. Anthropic&#x27;s record IPO rose back above its offering price after two days below it, and Nvidia reinstated Jensen Huang as CEO. Major League Baseball&#x27;s</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-11-29.mp3" length="10100114" type="audio/mpeg"/>
+      <guid isPermaLink="false">briefing-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+      <itunes:duration>1683</itunes:duration>
+    </item>
+  </channel>
+</rss>
