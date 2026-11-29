@@ -1,6 +1,6 @@
 """Rebuild feed.xml from the MP3s in episodes/ (newest first). Keeps the newest KEEP episodes."""
 import os, glob, datetime, subprocess, html
-BASE = "https://alfduck77.github.io/briefing-feed"
+BASE = "https://raw.githubusercontent.com/alfduck77/briefing-feed/main"
 KEEP = 14
 here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 files = sorted(glob.glob(os.path.join(here, "episodes", "*.mp3")), reverse=True)
@@ -30,7 +30,7 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <title>Daily News Brief</title>
-    <link>{BASE}/</link>
+    <link>https://github.com/alfduck77/briefing-feed</link>
     <language>en-us</language>
     <description>A private daily news briefing: markets, higher education, AI, the Royals and the Chiefs.</description>
     <itunes:author>Daily News Brief</itunes:author>
