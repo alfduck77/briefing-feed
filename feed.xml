@@ -9,7 +9,15 @@
     <itunes:image href="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/cover.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 29 Nov 2026 17:10:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:47:11 +0000</lastBuildDate>
+    <item>
+      <title>Daily News Briefing: Monday, November 30, 2026</title>
+      <description>Good morning. It is the last trading day of November, and stock futures are pointing higher after Asian markets extended last week&#x27;s rebound. Traders now see a Federal Reserve rate hike on December 9 as nearly certain, which makes Friday&#x27;s jobs report the week&#x27;s main event. Shoppers spent a record $13.1 billion online on Black Friday, and the Wall Street Journal reports SpaceX and Tesla are close to an all-stock merger that would be the largest deal ever. In AI, Anthropic is denying that Claude is trained to sabotage users&#x27; work, and Nvidia&#x27;s Jensen Huang heads to Capitol Hill. Baseball&#x27;s labor deal expires tomorrow night. And the Chiefs have benched Harrison Butker. Justin Tucker kicks Thursday night against the Rams.</description>
+      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-11-30.mp3" length="8940045" type="audio/mpeg"/>
+      <guid isPermaLink="false">briefing-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+      <itunes:duration>1489</itunes:duration>
+    </item>
     <item>
       <title>November 29 briefing (new voice)</title>
       <description>Good morning. Here is what matters on this Thanksgiving weekend Sunday. Wall Street finished its best week since April 2025 on Friday. The S&amp;P 500 jumped 5.6 percent as AI and chip stocks bounced back, but November is still a losing month going into Monday&#x27;s final session. Behind that rally, a hot October inflation report has markets pricing a near-certain Federal Reserve rate hike on December 9. Anthropic&#x27;s record IPO rose back above its offering price after two days below it, and Nvidia reinstated Jensen Huang as CEO. Major League Baseball&#x27;s labor deal expires Tuesday night, and a lockout is widely expected. The Royals added Alec Bohm to play third base. The Chiefs lost 13 to 10 in Buffalo on Thanksgiving night and now trail Denver in the AFC West on tiebreakers.</description>
