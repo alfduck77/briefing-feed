@@ -9,7 +9,15 @@
     <itunes:image href="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/cover.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 30 Nov 2026 10:47:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:40:35 +0000</lastBuildDate>
+    <item>
+      <title>Daily News Briefing: Tuesday, December 1, 2026</title>
+      <description>Good morning. The Chiefs&#x27; first injury report for Thursday night in Los Angeles shows right guard Trey Smith still sidelined, while Kenneth Walker practiced fully. Baseball&#x27;s labor deal expires tonight at 10:59 Central, and the Royals beat the freeze by signing Gold Glove outfielder Myles Straw. In AI, Anthropic says it will delay training its next model by at least six weeks for safety work, and its stock jumped almost 16 percent anyway. A data breach at Turnitin is a reminder that plagiarism-detection tools hold student and faculty data too. And on Wall Street, November ended with the S&amp;P 500 down about 3 percent, but stocks have now rebounded for two straight days, with today&#x27;s manufacturing and job-openings reports ahead of Friday&#x27;s jobs number.</description>
+      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-01.mp3" length="7935789" type="audio/mpeg"/>
+      <guid isPermaLink="false">briefing-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <itunes:duration>1322</itunes:duration>
+    </item>
     <item>
       <title>Daily News Briefing: Monday, November 30, 2026</title>
       <description>Good morning. It is the last trading day of November, and stock futures are pointing higher after Asian markets extended last week&#x27;s rebound. Traders now see a Federal Reserve rate hike on December 9 as nearly certain, which makes Friday&#x27;s jobs report the week&#x27;s main event. Shoppers spent a record $13.1 billion online on Black Friday, and the Wall Street Journal reports SpaceX and Tesla are close to an all-stock merger that would be the largest deal ever. In AI, Anthropic is denying that Claude is trained to sabotage users&#x27; work, and Nvidia&#x27;s Jensen Huang heads to Capitol Hill. Baseball&#x27;s labor deal expires tomorrow night. And the Chiefs have benched Harrison Butker. Justin Tucker kicks Thursday night against the Rams.</description>
