@@ -9,7 +9,15 @@
     <itunes:image href="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/cover.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 01 Dec 2026 10:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:44:47 +0000</lastBuildDate>
+    <item>
+      <title>Daily News Briefing: Wednesday, December 2, 2026</title>
+      <description>Good morning. Warren Buffett, the Omaha investor who turned a failing textile mill into Berkshire Hathaway, died Tuesday at 96. Baseball is now in a lockout that began at 11:01 Central last night, and the Royals got two small moves in before the deadline, re-signing Craig Kimbrel and trading for infielder Jack Brannigan. The Chiefs look likely to play Thursday in Los Angeles without right guard Trey Smith, though Kenneth Walker practiced fully again. In tech, House members accused Nvidia&#x27;s Jensen Huang of &quot;willful blindness&quot; after a 12-hour closed-door interview, and a report says OpenAI will burn $45 billion in cash this year. On Wall Street, stocks rose for a third straight day on strong factory and job-openings data, but the 10-year Treasury yield pushed above 5 percent and oil jumped nearly 5 percent on tanker attacks near the Strait of Hormuz.</description>
+      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-02.mp3" length="8719293" type="audio/mpeg"/>
+      <guid isPermaLink="false">briefing-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+      <itunes:duration>1453</itunes:duration>
+    </item>
     <item>
       <title>Daily News Briefing: Tuesday, December 1, 2026</title>
       <description>Good morning. The Chiefs&#x27; first injury report for Thursday night in Los Angeles shows right guard Trey Smith still sidelined, while Kenneth Walker practiced fully. Baseball&#x27;s labor deal expires tonight at 10:59 Central, and the Royals beat the freeze by signing Gold Glove outfielder Myles Straw. In AI, Anthropic says it will delay training its next model by at least six weeks for safety work, and its stock jumped almost 16 percent anyway. A data breach at Turnitin is a reminder that plagiarism-detection tools hold student and faculty data too. And on Wall Street, November ended with the S&amp;P 500 down about 3 percent, but stocks have now rebounded for two straight days, with today&#x27;s manufacturing and job-openings reports ahead of Friday&#x27;s jobs number.</description>
