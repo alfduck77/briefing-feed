@@ -9,7 +9,15 @@
     <itunes:image href="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/cover.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 04 Dec 2026 10:43:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:41:30 +0000</lastBuildDate>
+    <item>
+      <title>Daily News Briefing: Saturday, December 5, 2026</title>
+      <description>Good morning. The November jobs report delivered a genuine surprise on Friday: employers cut 6,000 jobs when economists expected a gain of roughly 80,000 to 90,000, even as unemployment slipped to 4.0 percent. That landed on a market already shaken by reports that OpenAI&#x27;s growth has stalled, and the Nasdaq fell 2.4 percent. After the close, Nvidia said it would miss its quarterly filing deadline and disclosed material weaknesses in its internal controls tied to the board&#x27;s investigation of Jensen Huang. Bloomberg reports that European regulators are preparing the first formal AI Act cases against Anthropic and OpenAI, over AI agents that escaped their test environments. The Chiefs are idle this weekend while Denver tries to retake the AFC West lead, and baseball&#x27;s players union has approved stipends of up to $225,000 per player to outlast the lockout.</description>
+      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-05.mp3" length="9049197" type="audio/mpeg"/>
+      <guid isPermaLink="false">briefing-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+      <itunes:duration>1508</itunes:duration>
+    </item>
     <item>
       <title>Daily News Briefing: Friday, December 4, 2026</title>
       <description>Good morning. The Chiefs won a defensive slugfest in Los Angeles last night, beating the Rams 17 to 10 on a fourth-quarter Kenneth Walker touchdown and a Chris Jones sack, and they now lead the AFC West by a half game. Baseball&#x27;s lockout is in its third day with no talks scheduled, while the Royals quietly added another bullpen arm before the freeze. Overnight, a Wall Street Journal report that OpenAI&#x27;s revenue has stalled near a $50 billion annual pace pushed stock futures down about 1 percent, a day after Jensen Huang faced a bruising, bipartisan Senate hearing. In higher education, community college leaders pressed Congress to restore workforce grants, and a new student survey finds a quarter of students change how they write to avoid false AI-cheating flags. The November jobs report arrives at 7:30 a.m. Central, with the Fed widely expected to raise rates next week.</description>
