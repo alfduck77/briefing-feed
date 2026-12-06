@@ -13,6 +13,10 @@ on:
         description: "Only render a short pronunciation sample (no publishing)"
         type: boolean
         default: false
+      rehearsal:
+        description: "Only record tests/rehearsal.md as a full-length test (no publishing)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -66,20 +70,29 @@ jobs:
           name: pronunciation-sample
           path: pronunciation-sample.mp3
           retention-days: 14
+      - name: Record full-length rehearsal
+        if: ${{ inputs.rehearsal }}
+        run: python tools/publish.py --rehearsal tests/rehearsal.md --model-dir models
+      - uses: actions/upload-artifact@v6
+        if: ${{ inputs.rehearsal }}
+        with:
+          name: rehearsal
+          path: rehearsal.mp3
+          retention-days: 14
       - uses: actions/configure-pages@v5
-        if: ${{ !inputs.sample }}
+        if: ${{ !inputs.sample && !inputs.rehearsal }}
         id: pages
       - name: Build site
-        if: ${{ !inputs.sample }}
+        if: ${{ !inputs.sample && !inputs.rehearsal }}
         run: python tools/publish.py --site-url "${{ steps.pages.outputs.base_url }}" --model-dir models
       - uses: actions/upload-pages-artifact@v4
-        if: ${{ !inputs.sample }}
+        if: ${{ !inputs.sample && !inputs.rehearsal }}
         with:
           path: site
 
   deploy:
     needs: build
-    if: ${{ !inputs.sample }}
+    if: ${{ !inputs.sample && !inputs.rehearsal }}
     runs-on: ubuntu-latest
     permissions:
       pages: write

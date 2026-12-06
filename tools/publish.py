@@ -242,6 +242,7 @@ def main():
     p.add_argument("--out", default="site")
     p.add_argument("--allow-empty", action="store_true")
     p.add_argument("--sample", help="render only the pronunciation sample to this MP3")
+    p.add_argument("--rehearsal", help="render this briefing .md to rehearsal.mp3 without publishing")
     a = p.parse_args()
     if a.sample:
         import speak
@@ -250,6 +251,15 @@ def main():
         print(open(f.name, encoding="utf-8").read(), flush=True)
         speak.speak(f.name, a.model_dir, a.sample, VOICE)
         print(f"Sample: {int(duration(a.sample))} s", flush=True)
+        return
+    if a.rehearsal:
+        start = time.time()
+        render(Path(a.rehearsal), Path("rehearsal.mp3"), a.model_dir)
+        minutes = (time.time() - start) / 60
+        report = f"Rehearsal: {int(duration('rehearsal.mp3'))} s of audio, recorded in {minutes:.1f} minutes"
+        print(report, flush=True)
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(report + "\n")
         return
     if not a.site_url:
         p.error("--site-url is required")
