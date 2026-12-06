@@ -36,6 +36,8 @@ The scheduled task's instructions are copied in `docs/scheduled-task.md`; open i
 
 ## Voice and pronunciation
 
+- Voice speed stays at 1.0. Never slow it or stretch the audio to hit a length; listeners
+  set their own playback speed.
 - Voice model and packages are pinned in `tools/requirements.txt`. The model files are
   cached between runs, so they are downloaded only when the cache is empty.
 - `tools/pronunciation.json` holds exact pronunciations (phonemes) for names. Entries
