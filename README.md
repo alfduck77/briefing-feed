@@ -13,7 +13,7 @@ anyone with the link can listen.
    `episodes/YYYY-MM-DD.txt` (the opening overview, used as the episode summary).
 2. That push starts the **Publish Daily News Brief** workflow in GitHub Actions. It
    turns the briefing into a listening script (`tools/make_script.py`), reads it with the
-   Kokoro `af_bella` voice (`tools/speak.py`), and deploys `feed.xml` plus the newest 14
+   Kokoro `am_michael` voice (`tools/speak.py`), and deploys `feed.xml` plus the newest 14
    MP3s to GitHub Pages (`tools/publish.py`).
 3. MP3s live only on the Pages site. They are never committed, so the repository stays small.
 

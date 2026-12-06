@@ -37,7 +37,7 @@ import make_script  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 EPISODES = ROOT / "episodes"
 KEEP = 14
-VOICE = "af_bella"
+VOICE = "am_michael"
 TITLE = "Daily News Brief"
 DESCRIPTION = "A private daily news briefing: markets, higher education, AI, the Royals and the Chiefs."
 CENTRAL = ZoneInfo("America/Chicago")
@@ -49,7 +49,7 @@ ET.register_namespace("itunes", ITUNES)
 ET.register_namespace("atom", ATOM)
 
 SAMPLE_TEXT = """[SECTION] Pronunciation sample.
-This is the Daily News Brief with the af_bella voice.
+This is the Daily News Brief with the am_michael voice.
 Travis Kelce and Patrick Mahomes led the 9-3 Chiefs past the Los Angeles Chargers, 27-20, with 1:05 left.
 Tyler Shough and Notre Dame both have a strong resume. Play will resume at 7 p.m. Central.
 The S&P 500 rose 0.40 percent on December 4. The Royals' ace finished with a 2.35 ERA.

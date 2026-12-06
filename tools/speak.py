@@ -18,7 +18,7 @@ import numpy as np
 from kokoro_onnx import Kokoro
 
 SR = 24000
-DEFAULT_VOICE = "af_bella"
+DEFAULT_VOICE = "am_michael"
 OVERRIDE = re.compile(r"\[([^\]]+)\]\(/[^)]*/\)")
 
 

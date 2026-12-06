@@ -1,7 +1,7 @@
 name: Publish Daily News Brief
 
 # Runs when the daily briefing (episodes/*.md) is pushed. Renders any new episode with
-# Kokoro (af_bella), reuses everything already published, and deploys feed + MP3s to
+# Kokoro (am_michael), reuses everything already published, and deploys feed + MP3s to
 # GitHub Pages. MP3s are never committed to git.
 on:
   push:
