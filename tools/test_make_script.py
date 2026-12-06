@@ -46,6 +46,11 @@ class SpeechRules(unittest.TestCase):
         self.assertEqual(say("The AI boom lifted ETFs; the CEO said $3.50."),
                          "The A I boom lifted E T Fs; the C E O said 3 dollars and 50 cents.")
 
+    def test_one_digit_cents(self):
+        self.assertEqual(say("$3.5 and $3.05 and $3.50 and $2.5 billion."),
+                         "3 dollars and 50 cents and 3 dollars and 5 cents and 3 dollars and 50 cents "
+                         "and 2.5 billion dollars.")
+
     def test_overrides_from_dictionary(self):
         text = clean("Kelce and the Los Angeles Rams. Notre Dame has a resume. Play will resume. Kelceville.",
                      closing="")

@@ -54,7 +54,7 @@ def money(m):
         return f"{amt} {scale} dollars"
     if "." in amt:
         d, c = amt.split(".")
-        c = int(c)
+        c = int((c + "0")[:2])  # $3.5 is 50 cents, not 5
         return f"{d} dollars" + (f" and {c} cents" if c else "")
     return f"{amt} dollars"
 

@@ -38,6 +38,8 @@ ROOT = Path(__file__).resolve().parent.parent
 EPISODES = ROOT / "episodes"
 KEEP = 14
 VOICE = "am_michael"
+WORDS_PER_MINUTE = 150          # am_michael, measured in the Dec 6 rehearsal (pauses included)
+LENGTH_RANGE = (0.60, 1.50)     # publish only if audio is 60-150% of the expected length
 TITLE = "Daily News Brief"
 DESCRIPTION = "A private daily news briefing: markets, higher education, AI, the Royals and the Chiefs."
 CENTRAL = ZoneInfo("America/Chicago")
@@ -106,14 +108,34 @@ def duration(path):
     return float(out or 0)
 
 
+def spoken_words(script):
+    """Words that will actually be read: drop [SECTION]/[STORY] markers and phoneme spellings."""
+    text = re.sub(r"\[(SECTION|STORY)\] ", "", script)
+    text = re.sub(r"\[([^\]]+)\]\(/[^)]*/\)", r"\1", text)
+    return len(text.split())
+
+
+def check_length(words, seconds):
+    """Stop if the recording is far shorter (cut off) or longer (garbled) than the script implies."""
+    expected = words / WORDS_PER_MINUTE * 60
+    low, high = expected * LENGTH_RANGE[0], expected * LENGTH_RANGE[1]
+    print(f"Length check: {words} words, expected about {expected / 60:.1f} min, "
+          f"got {seconds / 60:.1f} min (allowed {low / 60:.1f} to {high / 60:.1f})", flush=True)
+    if not low <= seconds <= high:
+        raise SystemExit(f"Recording length {seconds / 60:.1f} min is outside {low / 60:.1f} to "
+                         f"{high / 60:.1f} min for {words} words. Not publishing.")
+
+
 def render(md, out_mp3, model_dir):
     import speak
+    script_text = make_script.clean(md.read_text(encoding="utf-8"))
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as script:
-        script.write(make_script.clean(md.read_text(encoding="utf-8")))
+        script.write(script_text)
     try:
         speak.speak(script.name, model_dir, str(out_mp3), VOICE)
     finally:
         os.unlink(script.name)
+    check_length(spoken_words(script_text), duration(out_mp3))
 
 
 def read(path):

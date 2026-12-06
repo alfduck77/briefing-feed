@@ -1,0 +1,29 @@
+# Daily scheduled task (copy)
+
+This is a copy of the instructions for the Claude scheduled task **Daily news briefing and
+podcast episode**, which runs daily at 4:28 a.m. Central in Steven's Daily News Brief
+project. The live version is on claude.ai (Scheduled, then the task, then Edit). If you
+change one, change the other. Copied December 6, 2026.
+
+Not stored here: the project's own instructions and memory files (MEMORY.md,
+briefing-delivery.md), which set the briefing's sections, sources and style.
+
+---
+
+Daily run, 4:28 a.m. Central. Produce today's daily news briefing for Steven and publish it as a podcast episode. Use today's date in America/Chicago as YYYY-MM-DD.
+
+1. Read project memory first (MEMORY.md, briefing-delivery.md) for delivery preferences and research tips. The audio steps in podcast-audio.md are retired as of December 6, 2026; this prompt replaces them. Do not install Kokoro, download voice models, or make audio in this session. GitHub Actions makes the audio.
+
+2. Write the briefing exactly per the project instructions (five sections, 2,500 to 3,000 words, fresh web research for every section, verified numbers, clickable source links, no em dashes, broadcast style). Keep each story under a ### heading with its source links on the lines below it, so the podcast show notes can list them. Save it as /mnt/project-files/briefings/YYYY-MM-DD-briefing.md.
+
+3. Publish to the GitHub repo alfduck77/briefing-feed (branch main):
+   - Clone it. Copy the briefing to episodes/YYYY-MM-DD.md and put the briefing's opening overview paragraph in episodes/YYYY-MM-DD.txt.
+   - Every episode needs a unique name. If episodes/YYYY-MM-DD.md already exists, use YYYY-MM-DD-v2 for both files instead of replacing anything.
+   - Never add MP3s or any other audio files to the repo, and do not edit feed.xml or anything in tools/ or .github/.
+   - Commit and push to main (retry network errors up to 4 times). The push starts the "Publish Daily News Brief" workflow, which records the audio in the am_michael voice and publishes it to https://alfduck77.github.io/briefing-feed/feed.xml.
+
+4. Confirm: about 10 minutes after the push, fetch https://alfduck77.github.io/briefing-feed/feed.xml and check that it lists guid briefing-YYYY-MM-DD (or the -v2 name). If not, check again every 5 minutes, up to 35 minutes after the push. If it still isn't there, look at the latest run at https://github.com/alfduck77/briefing-feed/actions if you can and note what failed.
+
+5. Deliver: post in the project with the briefing .md file attached and a short plain-language summary of the top stories (no long execution report), and say the episode is in Pocket Casts. Do not use Claude Docs.
+
+If anything fails, retry with alternatives per the project instructions. If the briefing still cannot be completed, post a factual diagnostic. If the briefing is done but the episode didn't publish, still deliver the briefing and say plainly that the audio didn't publish and why. Steven is not a programmer; keep messages plain.

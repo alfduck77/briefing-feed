@@ -29,6 +29,11 @@ Optional files with the same name as an episode:
 To re-record an episode, commit it under a new name such as `YYYY-MM-DD-v2.md`. A
 published episode is never re-rendered, so podcast apps never see a changed file.
 
+Each new recording is checked before publishing: if its length is outside 60 to 150 percent
+of what the script's word count implies, the episode is held and the run fails visibly.
+The scheduled task's instructions are copied in `docs/scheduled-task.md`; open items are in
+`TODO.md`.
+
 ## Voice and pronunciation
 
 - Voice model and packages are pinned in `tools/requirements.txt`. The model files are
