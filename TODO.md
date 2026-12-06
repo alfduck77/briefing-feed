@@ -10,11 +10,12 @@ morning's episode and tick items off as they are confirmed.
 - [ ] https://alfduck77.github.io/briefing-feed/feed.xml lists `briefing-2026-12-07`.
 - [ ] The new episode uses the am_michael voice and its show notes list stories with source links.
 - [ ] Note how long the recording step took.
+- [ ] If all of the above passed, delete the pre-rewrite backup (`briefing-feed-backup.bundle`,
+      kept in Claude's workspace, not on GitHub). Steven approved this in advance. If anything
+      failed, keep it.
 
 ## Waiting on Steven
 
-- [ ] Delete the pre-rewrite backup (`briefing-feed-backup.bundle`, kept in Claude's
-      workspace, not on GitHub). Only after Steven approves.
 - [ ] Listen for pronunciation problems in the am_michael voice (names in
       `tools/pronunciation.json` were approved with a different voice).
 
