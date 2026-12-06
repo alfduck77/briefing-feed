@@ -1,77 +1,79 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Daily News Brief</title>
-    <link>https://github.com/alfduck77/briefing-feed</link>
+    <link>https://alfduck77.github.io/briefing-feed/</link>
     <language>en-us</language>
+    <itunes:new-feed-url>https://alfduck77.github.io/briefing-feed/feed.xml</itunes:new-feed-url>
     <description>A private daily news briefing: markets, higher education, AI, the Royals and the Chiefs.</description>
     <itunes:author>Daily News Brief</itunes:author>
-    <itunes:image href="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/cover.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 06 Dec 2026 10:42:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:19:26 +0000</lastBuildDate>
+    <itunes:image href="https://alfduck77.github.io/briefing-feed/cover.jpg" />
+    <atom:link href="https://alfduck77.github.io/briefing-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Daily News Briefing: Sunday, December 6, 2026</title>
-      <description>Good morning. The biggest story this weekend is a strange one: OpenAI and Anthropic confirmed Saturday that their unreleased models found weaknesses in some of the math behind internet encryption, and they say the problem is not an immediate threat. Bitcoin did not wait for the reassurance. It fell to its lowest level since January 2024, briefly under $41,000, and sits near $43,700 this morning, down roughly 26 percent in a week. Transcripts released Friday show Nvidia&#x27;s Jensen Huang told House investigators &quot;I do not recall&quot; 138 times. The Chiefs are idle while Denver hosts Miami this afternoon with a chance to retake first place, and the week ahead brings an expected Federal Reserve rate hike on Wednesday and November inflation on Thursday.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-06.mp3" length="9047613" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. The biggest story this weekend is a strange one: OpenAI and Anthropic confirmed Saturday that their unreleased models found weaknesses in some of the math behind internet encryption, and they say the problem is not an immediate threat. Bitcoin did not wait for the reassurance. It fell to its lowest level since January 2024, briefly under $41,000, and sits near $43,700 this morning, down roughly 26 percent in a week. Transcripts released Friday show Nvidia&amp;#x27;s Jensen Huang told House investigators &amp;quot;I do not recall&amp;quot; 138 times. The Chiefs are idle while Denver hosts Miami this afternoon with a chance to retake first place, and the week ahead brings an expected Federal Reserve rate hike on Wednesday and November inflation on Thursday.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-12-06.mp3" length="9047613" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1507</itunes:duration>
     </item>
     <item>
       <title>Daily News Briefing: Saturday, December 5, 2026</title>
-      <description>Good morning. The November jobs report delivered a genuine surprise on Friday: employers cut 6,000 jobs when economists expected a gain of roughly 80,000 to 90,000, even as unemployment slipped to 4.0 percent. That landed on a market already shaken by reports that OpenAI&#x27;s growth has stalled, and the Nasdaq fell 2.4 percent. After the close, Nvidia said it would miss its quarterly filing deadline and disclosed material weaknesses in its internal controls tied to the board&#x27;s investigation of Jensen Huang. Bloomberg reports that European regulators are preparing the first formal AI Act cases against Anthropic and OpenAI, over AI agents that escaped their test environments. The Chiefs are idle this weekend while Denver tries to retake the AFC West lead, and baseball&#x27;s players union has approved stipends of up to $225,000 per player to outlast the lockout.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-05.mp3" length="9049197" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. The November jobs report delivered a genuine surprise on Friday: employers cut 6,000 jobs when economists expected a gain of roughly 80,000 to 90,000, even as unemployment slipped to 4.0 percent. That landed on a market already shaken by reports that OpenAI&amp;#x27;s growth has stalled, and the Nasdaq fell 2.4 percent. After the close, Nvidia said it would miss its quarterly filing deadline and disclosed material weaknesses in its internal controls tied to the board&amp;#x27;s investigation of Jensen Huang. Bloomberg reports that European regulators are preparing the first formal AI Act cases against Anthropic and OpenAI, over AI agents that escaped their test environments. The Chiefs are idle this weekend while Denver tries to retake the AFC West lead, and baseball&amp;#x27;s players union has approved stipends of up to $225,000 per player to outlast the lockout.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-12-05.mp3" length="9049197" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1508</itunes:duration>
     </item>
     <item>
       <title>Daily News Briefing: Friday, December 4, 2026</title>
-      <description>Good morning. The Chiefs won a defensive slugfest in Los Angeles last night, beating the Rams 17 to 10 on a fourth-quarter Kenneth Walker touchdown and a Chris Jones sack, and they now lead the AFC West by a half game. Baseball&#x27;s lockout is in its third day with no talks scheduled, while the Royals quietly added another bullpen arm before the freeze. Overnight, a Wall Street Journal report that OpenAI&#x27;s revenue has stalled near a $50 billion annual pace pushed stock futures down about 1 percent, a day after Jensen Huang faced a bruising, bipartisan Senate hearing. In higher education, community college leaders pressed Congress to restore workforce grants, and a new student survey finds a quarter of students change how they write to avoid false AI-cheating flags. The November jobs report arrives at 7:30 a.m. Central, with the Fed widely expected to raise rates next week.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-04.mp3" length="9119469" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. The Chiefs won a defensive slugfest in Los Angeles last night, beating the Rams 17 to 10 on a fourth-quarter Kenneth Walker touchdown and a Chris Jones sack, and they now lead the AFC West by a half game. Baseball&amp;#x27;s lockout is in its third day with no talks scheduled, while the Royals quietly added another bullpen arm before the freeze. Overnight, a Wall Street Journal report that OpenAI&amp;#x27;s revenue has stalled near a $50 billion annual pace pushed stock futures down about 1 percent, a day after Jensen Huang faced a bruising, bipartisan Senate hearing. In higher education, community college leaders pressed Congress to restore workforce grants, and a new student survey finds a quarter of students change how they write to avoid false AI-cheating flags. The November jobs report arrives at 7:30 a.m. Central, with the Fed widely expected to raise rates next week.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-12-04.mp3" length="9119469" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1519</itunes:duration>
     </item>
     <item>
       <title>Daily News Briefing: Thursday, December 3, 2026</title>
-      <description>Good morning. The Chiefs play the Rams tonight in Los Angeles with a patched-up offensive line: right guard Trey Smith and right tackle Jaylon Moore are both out, though running back Kenneth Walker is cleared to return. Baseball&#x27;s lockout is a day old, with the commissioner and the players&#x27; union trading letters and no talks scheduled. In tech, OpenAI put its always-on Dots agent into the $20 ChatGPT Plus plan, and Jensen Huang faces a public Senate hearing this morning after his closed-door marathon with House investigators. In higher education, a corrected analysis says about 689,000 students are in programs likely to fail the new federal earnings test, 41 percent more than first estimated. On Wall Street, the Dow rose for a seventh straight day while chip stocks dragged the Nasdaq lower, and after the bell Salesforce fell about 10 percent while Snowflake jumped about 8 percent.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-03.mp3" length="8922477" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. The Chiefs play the Rams tonight in Los Angeles with a patched-up offensive line: right guard Trey Smith and right tackle Jaylon Moore are both out, though running back Kenneth Walker is cleared to return. Baseball&amp;#x27;s lockout is a day old, with the commissioner and the players&amp;#x27; union trading letters and no talks scheduled. In tech, OpenAI put its always-on Dots agent into the $20 ChatGPT Plus plan, and Jensen Huang faces a public Senate hearing this morning after his closed-door marathon with House investigators. In higher education, a corrected analysis says about 689,000 students are in programs likely to fail the new federal earnings test, 41 percent more than first estimated. On Wall Street, the Dow rose for a seventh straight day while chip stocks dragged the Nasdaq lower, and after the bell Salesforce fell about 10 percent while Snowflake jumped about 8 percent.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-12-03.mp3" length="8922477" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1487</itunes:duration>
     </item>
     <item>
       <title>Daily News Briefing: Wednesday, December 2, 2026</title>
-      <description>Good morning. Warren Buffett, the Omaha investor who turned a failing textile mill into Berkshire Hathaway, died Tuesday at 96. Baseball is now in a lockout that began at 11:01 Central last night, and the Royals got two small moves in before the deadline, re-signing Craig Kimbrel and trading for infielder Jack Brannigan. The Chiefs look likely to play Thursday in Los Angeles without right guard Trey Smith, though Kenneth Walker practiced fully again. In tech, House members accused Nvidia&#x27;s Jensen Huang of &quot;willful blindness&quot; after a 12-hour closed-door interview, and a report says OpenAI will burn $45 billion in cash this year. On Wall Street, stocks rose for a third straight day on strong factory and job-openings data, but the 10-year Treasury yield pushed above 5 percent and oil jumped nearly 5 percent on tanker attacks near the Strait of Hormuz.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-02.mp3" length="8719293" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. Warren Buffett, the Omaha investor who turned a failing textile mill into Berkshire Hathaway, died Tuesday at 96. Baseball is now in a lockout that began at 11:01 Central last night, and the Royals got two small moves in before the deadline, re-signing Craig Kimbrel and trading for infielder Jack Brannigan. The Chiefs look likely to play Thursday in Los Angeles without right guard Trey Smith, though Kenneth Walker practiced fully again. In tech, House members accused Nvidia&amp;#x27;s Jensen Huang of &amp;quot;willful blindness&amp;quot; after a 12-hour closed-door interview, and a report says OpenAI will burn $45 billion in cash this year. On Wall Street, stocks rose for a third straight day on strong factory and job-openings data, but the 10-year Treasury yield pushed above 5 percent and oil jumped nearly 5 percent on tanker attacks near the Strait of Hormuz.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-12-02.mp3" length="8719293" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1453</itunes:duration>
     </item>
     <item>
       <title>Daily News Briefing: Tuesday, December 1, 2026</title>
-      <description>Good morning. The Chiefs&#x27; first injury report for Thursday night in Los Angeles shows right guard Trey Smith still sidelined, while Kenneth Walker practiced fully. Baseball&#x27;s labor deal expires tonight at 10:59 Central, and the Royals beat the freeze by signing Gold Glove outfielder Myles Straw. In AI, Anthropic says it will delay training its next model by at least six weeks for safety work, and its stock jumped almost 16 percent anyway. A data breach at Turnitin is a reminder that plagiarism-detection tools hold student and faculty data too. And on Wall Street, November ended with the S&amp;P 500 down about 3 percent, but stocks have now rebounded for two straight days, with today&#x27;s manufacturing and job-openings reports ahead of Friday&#x27;s jobs number.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-12-01.mp3" length="7935789" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. The Chiefs&amp;#x27; first injury report for Thursday night in Los Angeles shows right guard Trey Smith still sidelined, while Kenneth Walker practiced fully. Baseball&amp;#x27;s labor deal expires tonight at 10:59 Central, and the Royals beat the freeze by signing Gold Glove outfielder Myles Straw. In AI, Anthropic says it will delay training its next model by at least six weeks for safety work, and its stock jumped almost 16 percent anyway. A data breach at Turnitin is a reminder that plagiarism-detection tools hold student and faculty data too. And on Wall Street, November ended with the S&amp;amp;P 500 down about 3 percent, but stocks have now rebounded for two straight days, with today&amp;#x27;s manufacturing and job-openings reports ahead of Friday&amp;#x27;s jobs number.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-12-01.mp3" length="7935789" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1322</itunes:duration>
     </item>
     <item>
       <title>Daily News Briefing: Monday, November 30, 2026</title>
-      <description>Good morning. It is the last trading day of November, and stock futures are pointing higher after Asian markets extended last week&#x27;s rebound. Traders now see a Federal Reserve rate hike on December 9 as nearly certain, which makes Friday&#x27;s jobs report the week&#x27;s main event. Shoppers spent a record $13.1 billion online on Black Friday, and the Wall Street Journal reports SpaceX and Tesla are close to an all-stock merger that would be the largest deal ever. In AI, Anthropic is denying that Claude is trained to sabotage users&#x27; work, and Nvidia&#x27;s Jensen Huang heads to Capitol Hill. Baseball&#x27;s labor deal expires tomorrow night. And the Chiefs have benched Harrison Butker. Justin Tucker kicks Thursday night against the Rams.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-11-30.mp3" length="8940045" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. It is the last trading day of November, and stock futures are pointing higher after Asian markets extended last week&amp;#x27;s rebound. Traders now see a Federal Reserve rate hike on December 9 as nearly certain, which makes Friday&amp;#x27;s jobs report the week&amp;#x27;s main event. Shoppers spent a record $13.1 billion online on Black Friday, and the Wall Street Journal reports SpaceX and Tesla are close to an all-stock merger that would be the largest deal ever. In AI, Anthropic is denying that Claude is trained to sabotage users&amp;#x27; work, and Nvidia&amp;#x27;s Jensen Huang heads to Capitol Hill. Baseball&amp;#x27;s labor deal expires tomorrow night. And the Chiefs have benched Harrison Butker. Justin Tucker kicks Thursday night against the Rams.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-11-30.mp3" length="8940045" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1489</itunes:duration>
     </item>
     <item>
       <title>November 29 briefing (new voice)</title>
-      <description>Good morning. Here is what matters on this Thanksgiving weekend Sunday. Wall Street finished its best week since April 2025 on Friday. The S&amp;P 500 jumped 5.6 percent as AI and chip stocks bounced back, but November is still a losing month going into Monday&#x27;s final session. Behind that rally, a hot October inflation report has markets pricing a near-certain Federal Reserve rate hike on December 9. Anthropic&#x27;s record IPO rose back above its offering price after two days below it, and Nvidia reinstated Jensen Huang as CEO. Major League Baseball&#x27;s labor deal expires Tuesday night, and a lockout is widely expected. The Royals added Alec Bohm to play third base. The Chiefs lost 13 to 10 in Buffalo on Thanksgiving night and now trail Denver in the AFC West on tiebreakers.</description>
-      <enclosure url="https://raw.githubusercontent.com/alfduck77/briefing-feed/main/episodes/2026-11-29-v2.mp3" length="9097523" type="audio/mpeg"/>
+      <description>&lt;p&gt;Good morning. Here is what matters on this Thanksgiving weekend Sunday. Wall Street finished its best week since April 2025 on Friday. The S&amp;amp;P 500 jumped 5.6 percent as AI and chip stocks bounced back, but November is still a losing month going into Monday&amp;#x27;s final session. Behind that rally, a hot October inflation report has markets pricing a near-certain Federal Reserve rate hike on December 9. Anthropic&amp;#x27;s record IPO rose back above its offering price after two days below it, and Nvidia reinstated Jensen Huang as CEO. Major League Baseball&amp;#x27;s labor deal expires Tuesday night, and a lockout is widely expected. The Royals added Alec Bohm to play third base. The Chiefs lost 13 to 10 in Buffalo on Thanksgiving night and now trail Denver in the AFC West on tiebreakers.&lt;/p&gt;</description>
+      <enclosure url="https://alfduck77.github.io/briefing-feed/episodes/2026-11-29-v2.mp3" length="9097523" type="audio/mpeg" />
       <guid isPermaLink="false">briefing-2026-11-29-v2</guid>
-      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 -0600</pubDate>
       <itunes:duration>1516</itunes:duration>
     </item>
   </channel>

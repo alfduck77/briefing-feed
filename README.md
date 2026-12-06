@@ -3,6 +3,9 @@
 Podcast feed for the Daily News Brief. Subscribe in a podcast app by URL:
 https://alfduck77.github.io/briefing-feed/feed.xml
 
+`feed.xml` in this repository is the old address, kept only as a forwarding notice to the
+new one. It is not updated and can be deleted once nobody uses the old address.
+
 The feed is unlisted (kept out of podcast directories), but the repository is public, so
 anyone with the link can listen.
 
