@@ -3,17 +3,6 @@
 Open items from the December 6, 2026 move to GitHub Pages. Check this after the next
 morning's episode and tick items off as they are confirmed.
 
-## Check after the December 7 episode
-
-- [ ] The 4:28 a.m. scheduled task pushed `episodes/2026-12-07.md` and `.txt` (and no MP3).
-- [ ] That push started the "Publish Daily News Brief" workflow, and it succeeded.
-- [ ] https://alfduck77.github.io/briefing-feed/feed.xml lists `briefing-2026-12-07`.
-- [ ] The new episode uses the am_michael voice and its show notes list stories with source links.
-- [ ] Note how long the recording step took.
-- [ ] If all of the above passed, delete the pre-rewrite backup (`briefing-feed-backup.bundle`,
-      kept in Claude's workspace, not on GitHub). Steven approved this in advance. If anything
-      failed, keep it.
-
 ## Waiting on Steven
 
 - [ ] Listen for pronunciation problems in the am_michael voice (names in
@@ -42,3 +31,7 @@ morning's episode and tick items off as they are confirmed.
 - [x] Recordings are held, not published, if their length is outside 60 to 150 percent of
       what the script's word count implies (150 words a minute).
 - [x] Copy of the scheduled-task instructions saved in `docs/scheduled-task.md`.
+- [x] First episode on the new process (December 7): the 4:28 a.m. task pushed the briefing with
+      no MP3, GitHub recorded 23.7 minutes in am_michael in under 5 minutes, passed the length
+      check, and published it with 18 linked stories in the show notes.
+- [x] Pre-rewrite backup deleted after the successful December 7 episode, as Steven approved.
