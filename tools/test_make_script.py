@@ -44,7 +44,16 @@ class SpeechRules(unittest.TestCase):
 
     def test_acronyms_and_money(self):
         self.assertEqual(say("The AI boom lifted ETFs; the CEO said $3.50."),
-                         "The A I boom lifted E T Fs; the C E O said 3 dollars and 50 cents.")
+                         "The [AI](/ˌAˈI/) boom lifted E T Fs; the C E O said 3 dollars and 50 cents.")
+
+    def test_ai_said_as_letters(self):
+        self.assertEqual(say("AI tools, AIs, AI's role and OpenAI. Ai Weiwei."),
+                         "[AI](/ˌAˈI/) tools, [AIs](/ˌAˈIz/), [AI's](/ˌAˈIz/) role and OpenAI. Ai Weiwei.")
+
+    def test_houthi_from_dictionary(self):
+        text = clean("The Houthis said a Houthi drone fell.", closing="")
+        self.assertIn("[Houthis](/hˈuθiz/)", text)
+        self.assertIn("[Houthi](/hˈuθi/)", text)
 
     def test_one_digit_cents(self):
         self.assertEqual(say("$3.5 and $3.05 and $3.50 and $2.5 billion."),

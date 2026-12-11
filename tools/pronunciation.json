@@ -23,5 +23,15 @@
     "phonemes": "ɹˈɛzəmˌA",
     "source": "https://dictionary.cambridge.org/us/dictionary/english/resume",
     "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with am_michael."
+  },
+  "Houthi": {
+    "phonemes": "hˈuθi",
+    "source": "Steven's request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Requested by Steven 2026-12-11; default misaki said HOW-thigh."
+  },
+  "Houthis": {
+    "phonemes": "hˈuθiz",
+    "source": "Steven's request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Requested by Steven 2026-12-11; default misaki said HOW-thighs."
   }
 }
