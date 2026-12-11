@@ -17,7 +17,7 @@ CLOSING = "That's your briefing for today. Thanks for listening."
 
 SPELL = ["AFC", "ETFs", "SAP", "ISM", "APRs", "ICCB", "IBHE", "ISAC", "AACC", "SEC", "ANT", "OPS", "FIP",
          "WHIP", "CBT", "CBA", "USTR", "IPO", "NFC", "RBIs", "DRS", "OAA", "WAR", "KC",
-         "NFL", "MLB", "GDP", "CPI", "CEO", "FBI", "AI", "UAW"]
+         "NFL", "MLB", "GDP", "CPI", "CEO", "FBI", "UAW"]
 WORDS = {"wOBA": "woba", "xwOBA": "expected woba", "wRC+": "W R C plus", "OPEC+": "OPEC plus",
          "Mahomes": "Muh-homes", "Thielbar": "Teel-bar", "S&P": "S and P", "No. ": "number ",
          "vs.": "versus", "Pt Diff": "point differential", "8-K": "8 K filing",
@@ -175,6 +175,17 @@ def apply_overrides(text, overrides):
                   text, flags=re.I)
 
 
+AI_PHONEMES = {"": "ˌAˈI", "s": "ˌAˈIz", "'s": "ˌAˈIz", "’s": "ˌAˈIz"}
+
+
+def spoken_ai(text):
+    """Say "AI" as the letters A-I (long A, eye). Spelled out as "A I", the phonemizer read the
+    first letter as the article "a" (uh) at the start of a phrase. Case-sensitive, so "Ai" and
+    "OpenAI" are left alone."""
+    return re.sub(r"(?<![\w\[])AI(s|'s|’s)?(?![\w\]])",
+                  lambda m: "[" + m[0] + "](/" + AI_PHONEMES[m[1] or ""] + "/)", text)
+
+
 def clean(text, overrides=None, closing=CLOSING):
     if overrides is None:
         overrides = json.loads(OVERRIDES.read_text(encoding="utf-8"))
@@ -229,6 +240,7 @@ def clean(text, overrides=None, closing=CLOSING):
         t = re.sub(rf"\b{re.escape(w)}\b", spell(w), t)
     t = re.sub(r"(\d+)-(\d+)-(\d+)", r"\1 \2 \3", t)
     t = apply_overrides(t, overrides)
+    t = spoken_ai(t)
     if closing and not t.rstrip().endswith(closing):
         t = t.rstrip() + "\n" + closing
     return t
