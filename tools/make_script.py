@@ -186,6 +186,18 @@ def spoken_ai(text):
                   lambda m: "[" + m[0] + "](/" + AI_PHONEMES[m[1] or ""] + "/)", text)
 
 
+SUFFIXES = {"Jr": "Junior", "Sr": "Senior"}
+
+
+def name_suffixes(text):
+    """Say "Jr." and "Sr." after a name as "Junior" and "Senior" (Kokoro read the letters).
+    The abbreviation's period is dropped mid-sentence and kept when it also ends the sentence."""
+    def say(m):
+        ends = bool(m[3]) and re.match(r"\s*(?:$|[A-Z\"'”’])", text[m.end():]) is not None
+        return m[1] + SUFFIXES[m[2]] + ("." if ends else "")
+    return re.sub(r"(?<=[A-Za-z])(,?\s+)(Jr|Sr)\b(\.)?", say, text)
+
+
 def clean(text, overrides=None, closing=CLOSING):
     if overrides is None:
         overrides = json.loads(OVERRIDES.read_text(encoding="utf-8"))
@@ -225,6 +237,7 @@ def clean(text, overrides=None, closing=CLOSING):
     for k, v in WORDS.items():
         t = t.replace(k, v)
     t = spoken_notation(t)
+    t = name_suffixes(t)
     t = re.sub(r"(?<=\d)\s*°\s*F\b", " degrees Fahrenheit", t, flags=re.I)
     t = re.sub(r"(?<=\d)\s*mph\b", " miles per hour", t, flags=re.I)
     t = re.sub(r"(?<=\d)\s*%", " percent", t)

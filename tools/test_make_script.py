@@ -1,6 +1,6 @@
 """Offline tests for make_script.py. Run: python3 tools/test_make_script.py"""
 import unittest
-from make_script import clean, CLOSING
+from make_script import clean, CLOSING, name_suffixes
 
 
 def say(text, overrides=None):
@@ -8,6 +8,14 @@ def say(text, overrides=None):
 
 
 class SpeechRules(unittest.TestCase):
+    def test_name_suffixes(self):
+        f = name_suffixes
+        self.assertEqual(f("linebacker Demetrius Knight Jr. did not practice"),
+                         "linebacker Demetrius Knight Junior did not practice")
+        self.assertEqual(f("He praised Martin Luther King Jr. Then he left."),
+                         "He praised Martin Luther King Junior. Then he left.")
+        self.assertEqual(f("Ken Griffey Sr., his father"), "Ken Griffey Senior, his father")
+
     def test_units(self):
         self.assertEqual(say("32°F, 15 mph, 2.35 ERA, 52%, $2.4 billion, a 9-3 record."),
                          "32 degrees Fahrenheit, 15 miles per hour, 2.35 earned run average, 52 percent, "
