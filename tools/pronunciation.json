@@ -2,36 +2,36 @@
   "Kelce": {
     "phonemes": "kˈɛlsi",
     "source": "https://www.pro-football-reference.com/friv/pronunciation-guide.htm",
-    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with am_michael."
+    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with the current voice."
   },
   "Shough": {
     "phonemes": "ʃˈʌk",
     "source": "https://www.si.com/nfl/nfl/tyler-shough-talks-about-his-name-saints-coach-kellen-moore",
-    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with am_michael."
+    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with the current voice."
   },
   "Los Angeles": {
     "phonemes": "lɔs ˈænʤələs",
     "source": "https://www.laalmanac.com/geography/ge13c.php",
-    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with am_michael."
+    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with the current voice."
   },
   "Notre Dame": {
     "phonemes": "nˈOɾəɹ dˈAm",
     "source": "https://www.oxfordlearnersdictionaries.com/us/definition/english/the-university-of-notre-dame",
-    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with am_michael."
+    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with the current voice."
   },
   "résumé": {
     "phonemes": "ɹˈɛzəmˌA",
     "source": "https://dictionary.cambridge.org/us/dictionary/english/resume",
-    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with am_michael."
+    "status": "From GeminiPod; listener-approved 2026-12-06 with a different voice. Recheck with the current voice."
   },
   "Houthi": {
     "phonemes": "hˈuθi",
-    "source": "Steven's request 2026-12-11 (HOO-thee / HOO-theez)",
-    "status": "Requested by Steven 2026-12-11; default misaki said HOW-thigh."
+    "source": "Listener request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Listener request 2026-12-11; default misaki said HOW-thigh."
   },
   "Houthis": {
     "phonemes": "hˈuθiz",
-    "source": "Steven's request 2026-12-11 (HOO-thee / HOO-theez)",
-    "status": "Requested by Steven 2026-12-11; default misaki said HOW-thighs."
+    "source": "Listener request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Listener request 2026-12-11; default misaki said HOW-thighs."
   }
 }

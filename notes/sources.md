@@ -1,0 +1,72 @@
+# Research Sources
+
+Notes on which websites have worked for research and which are blocked or unreliable. Facts only:
+the rules are in [BRIEFING.md](../BRIEFING.md). Consolidated December 19, 2026, from earlier run notes.
+Sites change, so treat this as a starting point.
+
+## General tips
+
+- Many news sites block automated fetching. Reposts of Reuters, AP and Bloomberg on other sites
+  (listed below) often work when the original doesn't.
+- Some search tools return stale results from the year before. If results look old, retry with a
+  more thorough search mode or add the date.
+- Weekend runs: use the last trading day's closes as the weekly recap, and add a week-ahead preview.
+
+## Markets
+
+- Closes with day, week and year-to-date: Yahoo-hosted AP "How major US stock indexes fared" (best;
+  apnews.com itself is blocked); portfolio-terminal.com/markets/stock-market-close/MONTH-D-YYYY
+  (also week, month, year to date, VIX, 10-year, sectors); ceoeconomy.com/article/nyse-market-close-YYYY-MM-DD;
+  stl.news closing report and its overnight page; bellrecap.com/stock-market-today-DATE;
+  thecompanychronicle.com closing story (VIX, yields, sectors, movers).
+- Oil settles: rigzone, thecircuitry.to, bbc.bm (Reuters), globaleye24.com, eurasiabusinessnews.com,
+  kitco.com PM report. Thursday settles can be hard to find.
+- Gold: longbridge.com metals close, ceoworld (futures settle), kitco.com.
+- Bitcoin on weekends: cryptonews.net, financefeeds.com, ittimes.com, ukrmedia.news.
+- Treasury yields: whendomarketsopen.com/market-history/DATE, longbridge.com.
+- Overnight futures and the day's calendar: Yahoo Finance live blog, Investing.com "what's moving
+  markets" (Yahoo or in.investing.com), swissinfo.ch Bloomberg wraps, Saxo Market Quick Take.
+- Fed and economic data: advisorperspectives.com, daveweisberger.substack.com, briefs.co,
+  investinglive week-ahead calendar, Reuters week-ahead via business-standard.com.
+- Company news: stockanalysis.com/news, fool.com stock-market-today (some days).
+- Unreliable, cross-check: vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
+- Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
+  investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
+
+## Higher education
+
+- Work: insidehighered.com articles and quick-takes, highereddive.com, ccdaily.com (homepage and
+  headlines; articles sometimes fail), hechingerreport, chalkbeat, newamerica.org, ccrc.tc.columbia.edu
+  blog, brookings.edu, kypolicy.org, lesliekking substack (higher-ed digest), Canvas release notes on
+  community.instructure.com, forth.news (Education Department releases).
+- Blocked: chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
+
+## AI and technology
+
+- Daily digests with original links: theneuron.ai (some days fail), aiweekly.co, aienews.org/digest,
+  daimonia.ai/ai-news/YYYY-MM-DD, dailyai.report/archive/YYYY-MM-DD, cammacmurchy.com/ai-briefing,
+  killtheai.com, join.dev. Verify any item that links only to Reddit.
+- Work: techcrunch, the-decoder.com, thehackernews.com, fortune, pymnts, siliconangle, thenextweb,
+  9to5mac, macrumors, windowscentral, engadget, blog.google, anthropic.com, eweek, chipdispatch.com.
+- Blocked: theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
+- Avoid: blog.tahababa.com (published false claims).
+
+## Chiefs and NFL
+
+- Game stories: ESPN recap pages (scoring summary) and cbssports.com/nfl/gametracker/recap/NFL_YYYYMMDD_AWAY@HOME/,
+  cbssports.com scoreboard for all finals.
+- Standings: espn.com/nfl/table and espn.co.uk/nfl/table/_/group/afc (may lag late Sunday games;
+  compute differentials from scores).
+- Playoff odds: playoffpicture.org/nfl/teams/kansas-city-chiefs (updated overnight), squawka.com,
+  profootballnetwork.com (playoff meter, AFC West scenarios), atozsports.com, statz.ai, clutchpoints
+  (The Athletic sim odds), powerrankingsguru.com/nfl/playoff-odds.
+- Betting lines: si.com betting, defirate.com, rollingout.
+- News: Yahoo-hosted Chiefs Wire, PFN, KC Star and SB Nation reposts; kmbc.com, kctv5, profootballrumors.
+- Blocked: arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
+
+## Royals and MLB
+
+- Work: mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
+  (payroll), royalskeep.com, FanGraphs and Spotrac player pages, justbaseball.com, bleachernation
+  (lockout roundups), baseballamerica, overslotbaseball, Yahoo-hosted Royals Review daily.
+- Blocked: royalsreview.com articles, insidethecrown (paywall).

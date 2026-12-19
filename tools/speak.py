@@ -1,6 +1,8 @@
 """Read a listening script aloud with the free Kokoro voice model and save an MP3.
 
-Usage: python3 tools/speak.py script.txt model_dir out.mp3 [voice]
+Usage: python3 tools/speak.py script.txt model_dir out.mp3 voice
+
+The podcast voice is set only in tools/publish.py (VOICE), which passes it in.
 
 Lines marked [SECTION] or [STORY] get a longer pause before them. Text is turned into
 phonemes by misaki (the phonemizer kokoro-onnx recommends for the v1.0 model), which also
@@ -18,7 +20,6 @@ import numpy as np
 from kokoro_onnx import Kokoro
 
 SR = 24000
-DEFAULT_VOICE = "am_michael"
 OVERRIDE = re.compile(r"\[([^\]]+)\]\(/[^)]*/\)")
 
 
@@ -44,7 +45,7 @@ def synth(kokoro, g2p, line, voice):
     return audio
 
 
-def speak(script, model_dir, out_mp3, voice=DEFAULT_VOICE):
+def speak(script, model_dir, out_mp3, voice):
     kokoro = Kokoro(os.path.join(model_dir, "kokoro-v1.0.onnx"), os.path.join(model_dir, "voices-v1.0.bin"))
     g2p = make_g2p()
     lines = [l.strip() for l in open(script, encoding="utf-8") if l.strip()]
@@ -74,4 +75,6 @@ def speak(script, model_dir, out_mp3, voice=DEFAULT_VOICE):
 
 
 if __name__ == "__main__":
-    speak(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else DEFAULT_VOICE)
+    if len(sys.argv) != 5:
+        sys.exit(__doc__)
+    speak(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4])
