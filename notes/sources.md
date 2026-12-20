@@ -26,6 +26,7 @@ Sites change, so treat this as a starting point.
 - Treasury yields: whendomarketsopen.com/market-history/DATE, longbridge.com.
 - Overnight futures and the day's calendar: Yahoo Finance live blog, Investing.com "what's moving
   markets" (Yahoo or in.investing.com), swissinfo.ch Bloomberg wraps, Saxo Market Quick Take.
+- Week-ahead calendar: hkmoneyclub.com and tradingkey.com week-ahead posts, newsquawk.com Week in Focus.
 - Fed and economic data: advisorperspectives.com, daveweisberger.substack.com, briefs.co,
   investinglive week-ahead calendar, Reuters week-ahead via business-standard.com.
 - Company news: stockanalysis.com/news, fool.com stock-market-today (some days).
@@ -45,9 +46,10 @@ Sites change, so treat this as a starting point.
 
 - Daily digests with original links: theneuron.ai (some days fail), aiweekly.co, aienews.org/digest,
   daimonia.ai/ai-news/YYYY-MM-DD, dailyai.report/archive/YYYY-MM-DD, cammacmurchy.com/ai-briefing,
-  killtheai.com, join.dev. Verify any item that links only to Reddit.
+  killtheai.com, join.dev, riorundown.substack.com, wpnews.pro (daily digest with links). Verify any item that links only to Reddit.
 - Work: techcrunch, the-decoder.com, thehackernews.com, fortune, pymnts, siliconangle, thenextweb,
   9to5mac, macrumors, windowscentral, engadget, blog.google, anthropic.com, eweek, chipdispatch.com.
+- bleepingcomputer.com articles sometimes fail; breachnews.com reposts its security stories.
 - Blocked: theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - Avoid: blog.tahababa.com (published false claims).
 
@@ -60,7 +62,7 @@ Sites change, so treat this as a starting point.
 - Playoff odds: playoffpicture.org/nfl/teams/kansas-city-chiefs (updated overnight), squawka.com,
   profootballnetwork.com (playoff meter, AFC West scenarios), atozsports.com, statz.ai, clutchpoints
   (The Athletic sim odds), powerrankingsguru.com/nfl/playoff-odds.
-- Betting lines: si.com betting, defirate.com, rollingout.
+- Betting lines: si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
 - News: Yahoo-hosted Chiefs Wire, PFN, KC Star and SB Nation reposts; kmbc.com, kctv5, profootballrumors.
 - Blocked: arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
