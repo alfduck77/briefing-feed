@@ -24,6 +24,8 @@ Sites change, so treat this as a starting point.
 - Gold: longbridge.com metals close, ceoworld (futures settle), kitco.com.
 - Bitcoin on weekends: cryptonews.net, financefeeds.com, ittimes.com, ukrmedia.news.
 - Treasury yields: whendomarketsopen.com/market-history/DATE, longbridge.com.
+- Monday overnight: AP Asia wrap on local TV sites (news4jax.com, clickorlando.com) gives Asian indexes and oil;
+  political.org Treasury preview (10-year, FedWatch, PCE consensus); investing.com "stocks to watch in the week ahead."
 - Overnight futures and the day's calendar: Yahoo Finance live blog, Investing.com "what's moving
   markets" (Yahoo or in.investing.com), swissinfo.ch Bloomberg wraps, Saxo Market Quick Take.
 - Week-ahead calendar: hkmoneyclub.com and tradingkey.com week-ahead posts, newsquawk.com Week in Focus.
@@ -36,7 +38,7 @@ Sites change, so treat this as a starting point.
 
 ## Higher education
 
-- Work: insidehighered.com articles and quick-takes, highereddive.com, ccdaily.com (homepage and
+- Work: sr.ithaka.org/publications (new research with methods), insidehighered.com articles and quick-takes, highereddive.com, ccdaily.com (homepage and
   headlines; articles sometimes fail), hechingerreport, chalkbeat, newamerica.org, ccrc.tc.columbia.edu
   blog, brookings.edu, kypolicy.org, lesliekking substack (higher-ed digest), Canvas release notes on
   community.instructure.com, forth.news (Education Department releases).
@@ -57,9 +59,11 @@ Sites change, so treat this as a starting point.
 
 - Game stories: ESPN recap pages (scoring summary) and cbssports.com/nfl/gametracker/recap/NFL_YYYYMMDD_AWAY@HOME/,
   cbssports.com scoreboard for all finals.
+- Scoring summaries: thescore.com/nfl/event/ID (quarter-by-quarter scoring plays). Sunday finals: newstribune.com NFL roundup.
 - Standings: espn.com/nfl/table and espn.co.uk/nfl/table/_/group/afc (may lag late Sunday games;
   compute differentials from scores).
-- Playoff odds: playoffpicture.org/nfl/teams/kansas-city-chiefs (updated overnight), squawka.com,
+- Playoff odds: squawka.com/us/nfl/teams/kansas-city-chiefs (model odds incl. AFC and Super Bowl, updated early morning),
+  playoffpicture.org/nfl/teams/kansas-city-chiefs (can lag a day),
   profootballnetwork.com (playoff meter, AFC West scenarios), atozsports.com, statz.ai, clutchpoints
   (The Athletic sim odds), powerrankingsguru.com/nfl/playoff-odds.
 - Betting lines: si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
@@ -71,4 +75,4 @@ Sites change, so treat this as a starting point.
 - Work: mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
   (payroll), royalskeep.com, FanGraphs and Spotrac player pages, justbaseball.com, bleachernation
   (lockout roundups), baseballamerica, overslotbaseball, Yahoo-hosted Royals Review daily.
-- Blocked: royalsreview.com articles, insidethecrown (paywall).
+- Blocked: royalsreview.com articles, insidethecrown (paywall), legionreport.com, rte.ie.
