@@ -32,6 +32,8 @@ Sites change, so treat this as a starting point.
 - Fed and economic data: advisorperspectives.com, daveweisberger.substack.com, briefs.co,
   investinglive week-ahead calendar, Reuters week-ahead via business-standard.com.
 - Company news: stockanalysis.com/news, fool.com stock-market-today (some days).
+- VIX and yields at the close: closinglook.substack.com. AP closing story: bnnbloomberg.ca. Overnight data recap: babypips.com.
+  Early-morning oil and futures: aktiencheck.de.
 - Unreliable, cross-check: vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
@@ -51,6 +53,7 @@ Sites change, so treat this as a starting point.
   killtheai.com, join.dev, riorundown.substack.com, wpnews.pro (daily digest with links). Verify any item that links only to Reddit.
 - Work: techcrunch, the-decoder.com, thehackernews.com, fortune, pymnts, siliconangle, thenextweb,
   9to5mac, macrumors, windowscentral, engadget, blog.google, anthropic.com, eweek, chipdispatch.com.
+- Independent model tests: artificialanalysis.ai/models. Also qz.com, securityweek.com, stockanalysis.com/news, ai.info/news.
 - bleepingcomputer.com articles sometimes fail; breachnews.com reposts its security stories.
 - Blocked: theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - Avoid: blog.tahababa.com (published false claims).
@@ -60,10 +63,12 @@ Sites change, so treat this as a starting point.
 - Game stories: ESPN recap pages (scoring summary) and cbssports.com/nfl/gametracker/recap/NFL_YYYYMMDD_AWAY@HOME/,
   cbssports.com scoreboard for all finals.
 - Scoring summaries: thescore.com/nfl/event/ID (quarter-by-quarter scoring plays). Sunday finals: newstribune.com NFL roundup.
+- Monday night games: footballdb.com box scores and statchasers.com have the full scoring summary within hours;
+  ESPN and CBS pages can be stuck on a mid-game copy.
 - Standings: espn.com/nfl/table and espn.co.uk/nfl/table/_/group/afc (may lag late Sunday games;
   compute differentials from scores).
 - Playoff odds: squawka.com/us/nfl/teams/kansas-city-chiefs (model odds incl. AFC and Super Bowl, updated early morning),
-  playoffpicture.org/nfl/teams/kansas-city-chiefs (can lag a day),
+  playoffpicture.org/nfl/teams/kansas-city-chiefs (can lag a day), profootballnetwork.com Chiefs playoff picture (updated right after games),
   profootballnetwork.com (playoff meter, AFC West scenarios), atozsports.com, statz.ai, clutchpoints
   (The Athletic sim odds), powerrankingsguru.com/nfl/playoff-odds.
 - Betting lines: si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
@@ -72,7 +77,7 @@ Sites change, so treat this as a starting point.
 
 ## Royals and MLB
 
-- Work: mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
+- Work: blogs.fangraphs.com (ZiPS), deepcountanalytics.com (win projections), yardbarker.com, mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
   (payroll), royalskeep.com, FanGraphs and Spotrac player pages, justbaseball.com, bleachernation
   (lockout roundups), baseballamerica, overslotbaseball, Yahoo-hosted Royals Review daily.
 - Blocked: royalsreview.com articles, insidethecrown (paywall), legionreport.com, rte.ie.
