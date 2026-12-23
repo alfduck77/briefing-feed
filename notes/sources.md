@@ -10,6 +10,7 @@ Sites change, so treat this as a starting point.
   (listed below) often work when the original doesn't.
 - Some search tools return stale results from the year before. If results look old, retry with a
   more thorough search mode or add the date.
+- Page fetches can be limited to about 100 an hour; save room for late checks.
 - Weekend runs: use the last trading day's closes as the weekly recap, and add a week-ahead preview.
 
 ## Markets
@@ -34,6 +35,7 @@ Sites change, so treat this as a starting point.
 - Company news: stockanalysis.com/news, fool.com stock-market-today (some days).
 - VIX and yields at the close: closinglook.substack.com. AP closing story: bnnbloomberg.ca. Overnight data recap: babypips.com.
   Early-morning oil and futures: aktiencheck.de.
+- Premarket: premarketdaily.com (closes, VIX, 10-year), oedigital.com (Reuters oil), qz.com and prnewswire.com (consumer confidence).
 - Unreliable, cross-check: vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
@@ -71,13 +73,14 @@ Sites change, so treat this as a starting point.
   playoffpicture.org/nfl/teams/kansas-city-chiefs (can lag a day), profootballnetwork.com Chiefs playoff picture (updated right after games),
   profootballnetwork.com (playoff meter, AFC West scenarios), atozsports.com, statz.ai, clutchpoints
   (The Athletic sim odds), powerrankingsguru.com/nfl/playoff-odds.
-- Betting lines: si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
+- Clinching and what-if scenarios: profootballnetwork.com/nfl-hq/playoff-scenarios/kansas-city-chiefs; AFC market prices: defirate.com/odds/nfl/afc.
+- Betting lines: statchasers.com matchup pages, si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
 - News: Yahoo-hosted Chiefs Wire, PFN, KC Star and SB Nation reposts; kmbc.com, kctv5, profootballrumors.
 - Blocked: arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
 ## Royals and MLB
 
-- Work: blogs.fangraphs.com (ZiPS), deepcountanalytics.com (win projections), yardbarker.com, mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
+- Work: worldbaseballnews.org/mlb-lockout (timeline), fangraphs.com/roster-resource/payroll/royals, blogs.fangraphs.com (ZiPS), deepcountanalytics.com (win projections), yardbarker.com, mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
   (payroll), royalskeep.com, FanGraphs and Spotrac player pages, justbaseball.com, bleachernation
   (lockout roundups), baseballamerica, overslotbaseball, Yahoo-hosted Royals Review daily.
 - Blocked: royalsreview.com articles, insidethecrown (paywall), legionreport.com, rte.ie.
