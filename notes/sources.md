@@ -36,6 +36,8 @@ Sites change, so treat this as a starting point.
 - VIX and yields at the close: closinglook.substack.com. AP closing story: bnnbloomberg.ca. Overnight data recap: babypips.com.
   Early-morning oil and futures: aktiencheck.de.
 - Premarket: premarketdaily.com (closes, VIX, 10-year), oedigital.com (Reuters oil), qz.com and prnewswire.com (consumer confidence).
+- Economic data detail with revisions: admiralmarkets.com traders-blog; gsmglobalnews.com (jobless claims); housingwire.com (home sales); zerohedge.com Newsquawk wrap (oil settles).
+- Brent quotes differ by contract month (Feb vs. March); say which one.
 - Unreliable, cross-check: vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
@@ -46,7 +48,8 @@ Sites change, so treat this as a starting point.
   headlines; articles sometimes fail), hechingerreport, chalkbeat, newamerica.org, ccrc.tc.columbia.edu
   blog, brookings.edu, kypolicy.org, lesliekking substack (higher-ed digest), Canvas release notes on
   community.instructure.com, forth.news (Education Department releases).
-- Blocked: chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
+- Workforce Pell: opportunitydata.org tracker, iccb.org Workforce Pell page. kpbs.org reposts NPR education stories.
+- Blocked: npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
 
@@ -55,7 +58,7 @@ Sites change, so treat this as a starting point.
   killtheai.com, join.dev, riorundown.substack.com, wpnews.pro (daily digest with links). Verify any item that links only to Reddit.
 - Work: techcrunch, the-decoder.com, thehackernews.com, fortune, pymnts, siliconangle, thenextweb,
   9to5mac, macrumors, windowscentral, engadget, blog.google, anthropic.com, eweek, chipdispatch.com.
-- Independent model tests: artificialanalysis.ai/models. Also qz.com, securityweek.com, stockanalysis.com/news, ai.info/news.
+- Independent model tests: artificialanalysis.ai/models, metr.org, epoch.ai/data-insights. Also qz.com, securityweek.com, stockanalysis.com/news, ai.info/news.
 - bleepingcomputer.com articles sometimes fail; breachnews.com reposts its security stories.
 - Blocked: theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - Avoid: blog.tahababa.com (published false claims).
@@ -74,7 +77,8 @@ Sites change, so treat this as a starting point.
   profootballnetwork.com (playoff meter, AFC West scenarios), atozsports.com, statz.ai, clutchpoints
   (The Athletic sim odds), powerrankingsguru.com/nfl/playoff-odds.
 - Clinching and what-if scenarios: profootballnetwork.com/nfl-hq/playoff-scenarios/kansas-city-chiefs; AFC market prices: defirate.com/odds/nfl/afc.
-- Betting lines: statchasers.com matchup pages, si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
+- nfl.com weekly "postseason probabilities" story has Next Gen Stats win/lose odds for every contender. 49erswebzone.com has full practice reports for both teams.
+- Betting lines: foxsports.com weekly odds list, statchasers.com matchup pages, si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
 - News: Yahoo-hosted Chiefs Wire, PFN, KC Star and SB Nation reposts; kmbc.com, kctv5, profootballrumors.
 - Blocked: arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
