@@ -38,6 +38,7 @@ Sites change, so treat this as a starting point.
 - Premarket: premarketdaily.com (closes, VIX, 10-year), oedigital.com (Reuters oil), qz.com and prnewswire.com (consumer confidence).
 - Economic data detail with revisions: admiralmarkets.com traders-blog; gsmglobalnews.com (jobless claims); housingwire.com (home sales); zerohedge.com Newsquawk wrap (oil settles).
 - Brent quotes differ by contract month (Feb vs. March); say which one.
+- thecompanychronicle.com also has separate oil settle and mortgage rate stories; AP Asia wrap on ksat.com. stocktitan.net daily live page (movers, deals).
 - Unreliable, cross-check: vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
@@ -49,7 +50,8 @@ Sites change, so treat this as a starting point.
   blog, brookings.edu, kypolicy.org, lesliekking substack (higher-ed digest), Canvas release notes on
   community.instructure.com, forth.news (Education Department releases).
 - Workforce Pell: opportunitydata.org tracker, iccb.org Workforce Pell page. kpbs.org reposts NPR education stories.
-- Blocked: npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
+- kunm.org reposts NPR transcripts; acenet.edu and casrai.org worked for rulemaking and court rulings; ihep.org press page.
+- Blocked: link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
 
@@ -60,6 +62,7 @@ Sites change, so treat this as a starting point.
   9to5mac, macrumors, windowscentral, engadget, blog.google, anthropic.com, eweek, chipdispatch.com.
 - Independent model tests: artificialanalysis.ai/models, metr.org, epoch.ai/data-insights. Also qz.com, securityweek.com, stockanalysis.com/news, ai.info/news.
 - bleepingcomputer.com articles sometimes fail; breachnews.com reposts its security stories.
+- openai.com reports and alignment.anthropic.com open directly; artificiallyintimidating.com daily brief links to originals.
 - Blocked: theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - Avoid: blog.tahababa.com (published false claims).
 
