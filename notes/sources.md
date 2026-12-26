@@ -39,7 +39,8 @@ Sites change, so treat this as a starting point.
 - Economic data detail with revisions: admiralmarkets.com traders-blog; gsmglobalnews.com (jobless claims); housingwire.com (home sales); zerohedge.com Newsquawk wrap (oil settles).
 - Brent quotes differ by contract month (Feb vs. March); say which one.
 - thecompanychronicle.com also has separate oil settle and mortgage rate stories; AP Asia wrap on ksat.com. stocktitan.net daily live page (movers, deals).
-- Unreliable, cross-check: vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
+- Weekly sector returns and calendar: edwardlane.substack.com. Bitcoin on holidays: en.cryptonomist.ch.
+- Unreliable, cross-check: newsy-today.com, vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
 
@@ -51,6 +52,7 @@ Sites change, so treat this as a starting point.
   community.instructure.com, forth.news (Education Department releases).
 - Workforce Pell: opportunitydata.org tracker, iccb.org Workforce Pell page. kpbs.org reposts NPR education stories.
 - kunm.org reposts NPR transcripts; acenet.edu and casrai.org worked for rulemaking and court rulings; ihep.org press page.
+- ccrc.tc.columbia.edu/publications.html lists new studies; its pages and PDFs open. today.uic.edu for UIC bargaining.
 - Blocked: link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
@@ -63,7 +65,8 @@ Sites change, so treat this as a starting point.
 - Independent model tests: artificialanalysis.ai/models, metr.org, epoch.ai/data-insights. Also qz.com, securityweek.com, stockanalysis.com/news, ai.info/news.
 - bleepingcomputer.com articles sometimes fail; breachnews.com reposts its security stories.
 - openai.com reports and alignment.anthropic.com open directly; artificiallyintimidating.com daily brief links to originals.
-- Blocked: theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
+- the-decoder.com homepage lists the newest stories (some are paywalled); newsroom.aaa.com has gas prices.
+- Blocked: nbcnews.com, theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - Avoid: blog.tahababa.com (published false claims).
 
 ## Chiefs and NFL
@@ -83,7 +86,8 @@ Sites change, so treat this as a starting point.
 - nfl.com weekly "postseason probabilities" story has Next Gen Stats win/lose odds for every contender. 49erswebzone.com has full practice reports for both teams.
 - Betting lines: foxsports.com weekly odds list, statchasers.com matchup pages, si.com betting, defirate.com, rollingout, bangthebook.com (updated daily), bleachernation.com/picks. actionnetwork.com fails.
 - News: Yahoo-hosted Chiefs Wire, PFN, KC Star and SB Nation reposts; kmbc.com, kctv5, profootballrumors.
-- Blocked: arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
+- playoffpicture.org was updated within an hour of the Christmas game. espn.com/nfl/game/_/gameId/ID has timed scoring plays.
+- Blocked: milehighreport.com, arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
 ## Royals and MLB
 
