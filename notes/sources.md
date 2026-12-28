@@ -41,6 +41,7 @@ Sites change, so treat this as a starting point.
 - thecompanychronicle.com also has separate oil settle and mortgage rate stories; AP Asia wrap on ksat.com. stocktitan.net daily live page (movers, deals).
 - Weekly sector returns and calendar: edwardlane.substack.com. Bitcoin on holidays: en.cryptonomist.ch.
 - buttondown.com/marketsunrise (week-ahead forecasts, VIX), globaloilshock.com (Brent and WTI settles by contract month), kavimarketbrief.substack.com, newyorkfed.org household debt.
+- Breaking overnight: premarketdaily.com, jbiznews.com, easternherald.com (oil by contract month), business-standard.com (AP).
 - Unreliable, cross-check: newsy-today.com, vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
@@ -55,6 +56,7 @@ Sites change, so treat this as a starting point.
 - kunm.org reposts NPR transcripts; acenet.edu and casrai.org worked for rulemaking and court rulings; ihep.org press page.
 - ccrc.tc.columbia.edu/publications.html lists new studies; its pages and PDFs open. today.uic.edu for UIC bargaining.
 - casrai.org and university newsrooms (newsroom.haas.berkeley.edu) for research papers; iccb.org enrollment releases; koreaherald.com.
+- tucson.com, kgun9.com and kold.com for University of Arizona news; dysruptionhub.com profiles cyber incidents.
 - Blocked: link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
@@ -69,6 +71,7 @@ Sites change, so treat this as a starting point.
 - bleepingcomputer.com articles sometimes fail; breachnews.com reposts its security stories.
 - openai.com reports and alignment.anthropic.com open directly; artificiallyintimidating.com daily brief links to originals.
 - the-decoder.com homepage lists the newest stories (some are paywalled); newsroom.aaa.com has gas prices.
+- cyberinsider.com, chipdispatch.com and xda-developers.com open; wpnews.pro and digestai.news/week list the day's stories.
 - Blocked: nbcnews.com, theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - Avoid: blog.tahababa.com (published false claims).
 
@@ -91,6 +94,7 @@ Sites change, so treat this as a starting point.
 - News: Yahoo-hosted Chiefs Wire, PFN, KC Star and SB Nation reposts; kmbc.com, kctv5, profootballrumors.
 - playoffpicture.org was updated within an hour of the Christmas game. espn.com/nfl/game/_/gameId/ID has timed scoring plays.
 - weatherqb.com has kickoff forecasts; thescore.com carries AP follow-ups; heavy.com and nbcsportsbayarea.com for roster moves. The CBS playoff-picture story's text can mix weeks, so cross-check it.
+- After Sunday games: rosterspin.com and atozsports.com/nfl-playoff-predictor update the same night (squawka and playoffpicture can lag); nerdsports.com box scores; sports.mynorthwest.com and kcra.com carry AP recaps; espn.co.uk/nfl/table/_/group/afc was current by early Monday.
 - Blocked: milehighreport.com, arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
 ## Royals and MLB
