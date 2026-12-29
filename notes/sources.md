@@ -43,6 +43,7 @@ Sites change, so treat this as a starting point.
 - buttondown.com/marketsunrise (week-ahead forecasts, VIX), globaloilshock.com (Brent and WTI settles by contract month), kavimarketbrief.substack.com, newyorkfed.org household debt.
 - Breaking overnight: premarketdaily.com, jbiznews.com, easternherald.com (oil by contract month), business-standard.com (AP).
 - Unreliable, cross-check: newsy-today.com, vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
+- krmg.com (AP index closes), miltonbergedge.com/daily/DATE (sectors, movers), swissinfo.ch (Bloomberg overnight wrap), tickerspark.ai (regional Fed surveys) worked Dec 29.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
 
@@ -57,7 +58,8 @@ Sites change, so treat this as a starting point.
 - ccrc.tc.columbia.edu/publications.html lists new studies; its pages and PDFs open. today.uic.edu for UIC bargaining.
 - casrai.org and university newsrooms (newsroom.haas.berkeley.edu) for research papers; iccb.org enrollment releases; koreaherald.com.
 - tucson.com, kgun9.com and kold.com for University of Arizona news; dysruptionhub.com profiles cyber incidents.
-- Blocked: link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
+- gvwire.com (Fresno colleges), aflcio.org (faculty contracts), reason.com/volokh (court rulings), theassemblync.com open.
+- Blocked: tandfonline.com, link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
 
@@ -94,6 +96,7 @@ Sites change, so treat this as a starting point.
 - News: Yahoo-hosted Chiefs Wire, PFN, KC Star and SB Nation reposts; kmbc.com, kctv5, profootballrumors.
 - playoffpicture.org was updated within an hour of the Christmas game. espn.com/nfl/game/_/gameId/ID has timed scoring plays.
 - weatherqb.com has kickoff forecasts; thescore.com carries AP follow-ups; heavy.com and nbcsportsbayarea.com for roster moves. The CBS playoff-picture story's text can mix weeks, so cross-check it.
+- playoffrace.com/nfl/chiefs (odds and scenarios) and si.com clinching scenarios (Monday) open; cbssports.com team injury page is current.
 - After Sunday games: rosterspin.com and atozsports.com/nfl-playoff-predictor update the same night (squawka and playoffpicture can lag); nerdsports.com box scores; sports.mynorthwest.com and kcra.com carry AP recaps; espn.co.uk/nfl/table/_/group/afc was current by early Monday.
 - Blocked: milehighreport.com, arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
