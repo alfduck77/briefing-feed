@@ -44,6 +44,7 @@ Sites change, so treat this as a starting point.
 - Breaking overnight: premarketdaily.com, jbiznews.com, easternherald.com (oil by contract month), business-standard.com (AP).
 - Unreliable, cross-check: newsy-today.com, vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - krmg.com (AP index closes), miltonbergedge.com/daily/DATE (sectors, movers), swissinfo.ch (Bloomberg overnight wrap), tickerspark.ai (regional Fed surveys) worked Dec 29.
+- post-gazette.com (AP closing story), global-view.com (overnight wrap, Bitcoin), actionforex.com (weekly calendar with consensus), investinglive.com (Fed previews) worked Dec 30; krmg.com and wtop.com failed.
 - Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
 
@@ -59,7 +60,8 @@ Sites change, so treat this as a starting point.
 - casrai.org and university newsrooms (newsroom.haas.berkeley.edu) for research papers; iccb.org enrollment releases; koreaherald.com.
 - tucson.com, kgun9.com and kold.com for University of Arizona news; dysruptionhub.com profiles cyber incidents.
 - gvwire.com (Fresno colleges), aflcio.org (faculty contracts), reason.com/volokh (court rulings), theassemblync.com open.
-- Blocked: tandfonline.com, link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
+- mass.gov/audit (state audits of colleges), veteran.com and militarytimes.com (veterans law) open. ccdaily.com commentary opens.
+- Blocked: nature.com, tandfonline.com, link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
 
@@ -74,6 +76,7 @@ Sites change, so treat this as a starting point.
 - openai.com reports and alignment.anthropic.com open directly; artificiallyintimidating.com daily brief links to originals.
 - the-decoder.com homepage lists the newest stories (some are paywalled); newsroom.aaa.com has gas prices.
 - cyberinsider.com, chipdispatch.com and xda-developers.com open; wpnews.pro and digestai.news/week list the day's stories.
+- support.claude.com and anthropic.com/legal open; 9to5google.com, abc.net.au, scmp.com (excerpt) open.
 - Blocked: nbcnews.com, theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - Avoid: blog.tahababa.com (published false claims).
 
@@ -98,6 +101,7 @@ Sites change, so treat this as a starting point.
 - weatherqb.com has kickoff forecasts; thescore.com carries AP follow-ups; heavy.com and nbcsportsbayarea.com for roster moves. The CBS playoff-picture story's text can mix weeks, so cross-check it.
 - playoffrace.com/nfl/chiefs (odds and scenarios) and si.com clinching scenarios (Monday) open; cbssports.com team injury page is current.
 - After Sunday games: rosterspin.com and atozsports.com/nfl-playoff-predictor update the same night (squawka and playoffpicture can lag); nerdsports.com box scores; sports.mynorthwest.com and kcra.com carry AP recaps; espn.co.uk/nfl/table/_/group/afc was current by early Monday.
+- chargers.com posts both teams' practice reports; sharpfootballanalysis.com has matchup stats; athlonsports.com opens.
 - Blocked: milehighreport.com, arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
 ## Royals and MLB
@@ -105,4 +109,5 @@ Sites change, so treat this as a starting point.
 - Work: worldbaseballnews.org/mlb-lockout (timeline), fangraphs.com/roster-resource/payroll/royals, blogs.fangraphs.com (ZiPS), deepcountanalytics.com (win projections), yardbarker.com, mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
   (payroll), royalskeep.com, FanGraphs and Spotrac player pages, justbaseball.com, bleachernation
   (lockout roundups), baseballamerica, overslotbaseball, Yahoo-hosted Royals Review daily.
+- royalskeep.com articles came back empty Dec 30. tjstats.ca has Statcast player pages.
 - Blocked: royalsreview.com articles, insidethecrown (paywall), legionreport.com, rte.ie.
