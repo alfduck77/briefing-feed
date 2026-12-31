@@ -56,7 +56,8 @@ It is not updated and can be deleted once nobody uses the old address. Open item
 - The voice is set in one place: `VOICE` in `tools/publish.py`.
 - Voice speed stays at 1.0. Never slow the voice or stretch the audio to hit a length; listeners set
   their own playback speed.
-- The voice model and packages are pinned in `tools/requirements.txt`. The model files are cached
+- The packages are pinned in `tools/requirements.txt` and `tools/constraints.txt`, and the voice model in
+  `tools/model.sha256`. The model files are cached
   between runs, so they are downloaded only when the cache is empty.
 - `tools/pronunciation.json` holds exact pronunciations (misaki phonemes, whole words, any
   capitalization). Acronyms read as letters are listed in `tools/make_script.py`.
