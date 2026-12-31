@@ -45,7 +45,8 @@ Sites change, so treat this as a starting point.
 - Unreliable, cross-check: newsy-today.com, vistapglobal, 24/7 Wall St cards, wiseview, finexus.net.
 - krmg.com (AP index closes), miltonbergedge.com/daily/DATE (sectors, movers), swissinfo.ch (Bloomberg overnight wrap), tickerspark.ai (regional Fed surveys) worked Dec 29.
 - post-gazette.com (AP closing story), global-view.com (overnight wrap, Bitcoin), actionforex.com (weekly calendar with consensus), investinglive.com (Fed previews) worked Dec 30; krmg.com and wtop.com failed.
-- Blocked or failing: bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
+- closinglook.substack.com, eurasiabusinessnews.com, babypips.com recap and swissinfo.ch worked Dec 31; the Yahoo live blog's saved copy had pre-final closes.
+- Blocked or failing: ctpost.com, usnews.com, wtop.com, bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
 
 ## Higher education
@@ -61,6 +62,7 @@ Sites change, so treat this as a starting point.
 - tucson.com, kgun9.com and kold.com for University of Arizona news; dysruptionhub.com profiles cyber incidents.
 - gvwire.com (Fresno colleges), aflcio.org (faculty contracts), reason.com/volokh (court rulings), theassemblync.com open.
 - mass.gov/audit (state audits of colleges), veteran.com and militarytimes.com (veterans law) open. ccdaily.com commentary opens.
+- ilga.gov (Illinois public acts), nscresearchcenter.org (enrollment) and vpm.org open.
 - Blocked: nature.com, tandfonline.com, link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
@@ -109,5 +111,5 @@ Sites change, so treat this as a starting point.
 - Work: worldbaseballnews.org/mlb-lockout (timeline), fangraphs.com/roster-resource/payroll/royals, blogs.fangraphs.com (ZiPS), deepcountanalytics.com (win projections), yardbarker.com, mlbtraderumors.com team page and payroll tracker, si.com Royals On SI, kingsofkauffman.com
   (payroll), royalskeep.com, FanGraphs and Spotrac player pages, justbaseball.com, bleachernation
   (lockout roundups), baseballamerica, overslotbaseball, Yahoo-hosted Royals Review daily.
-- royalskeep.com articles came back empty Dec 30. tjstats.ca has Statcast player pages.
+- frontofficesports.com (lockout) and kmbc.com (stadium) open. royalskeep.com articles came back empty Dec 30. tjstats.ca has Statcast player pages.
 - Blocked: royalsreview.com articles, insidethecrown (paywall), legionreport.com, rte.ie.
