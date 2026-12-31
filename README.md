@@ -18,7 +18,7 @@ change it here, in that one file, and nowhere else.
 | [RUN.md](RUN.md) | The morning production steps, written so any AI assistant can follow them. |
 | [notes/](notes/) | Research notes kept by the morning run: sources that work, recent stories, closing numbers. Facts only, never rules. |
 | `tools/publish.py` | Audio and feed settings: the voice (`VOICE`), how many episodes the feed keeps (`KEEP`), title and description. |
-| `tools/pronunciation.json` | Exact pronunciations for names and words. |
+| `tools/pronunciation.json` | Exact pronunciations for names and words. This is a copy of the shared list in Steven's private podcast-toolkit repository. It is the one exception to the rule above: change the shared list first, then copy the whole file here and to W-E-Pod. |
 | `tools/make_script.py` | How written text becomes spoken text (numbers, money, acronyms). |
 | `episodes/` | Every episode's script (`.md`) and summary (`.txt`), kept permanently. |
 

@@ -63,6 +63,14 @@ class SpeechRules(unittest.TestCase):
         self.assertIn("[Houthis](/hˈuθiz/)", text)
         self.assertIn("[Houthi](/hˈuθi/)", text)
 
+    def test_restaurant_from_dictionary(self):
+        text = clean("Restaurants closed. The restaurant's owner and a restaurant’s chef left one restaurant. "
+                     "A restaurateur stayed.", closing="")
+        for expected in ("[Restaurants](/ɹˈɛstɹˌɑnts/)", "[restaurant's](/ɹˈɛstɹˌɑnts/)",
+                         "[restaurant’s](/ɹˈɛstɹˌɑnts/)", "one [restaurant](/ɹˈɛstɹˌɑnt/).",
+                         "A restaurateur stayed."):
+            self.assertIn(expected, text)
+
     def test_one_digit_cents(self):
         self.assertEqual(say("$3.5 and $3.05 and $3.50 and $2.5 billion."),
                          "3 dollars and 50 cents and 3 dollars and 5 cents and 3 dollars and 50 cents "

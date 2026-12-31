@@ -56,7 +56,8 @@ Travis Kelce and Patrick Mahomes led the 9-3 Chiefs past the Los Angeles Charger
 Tyler Shough and Notre Dame both have a strong resume. Play will resume at 7 p.m. Central.
 The S&P 500 rose 0.40 percent on December 4. The Royals' ace finished with a 2.35 ERA.
 Your 401(k) and Super Bowl LX. King Charles III. The AI boom and the CEO's $3.50 guidance.
-AI stocks fell after Houthi rebels fired on ships; the Houthis claimed the attack."""
+AI stocks fell after Houthi rebels fired on ships; the Houthis claimed the attack.
+The restaurant opened in May. Two other restaurants closed, and the restaurant's owner moved away."""
 
 
 def episode_stems():
