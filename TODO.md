@@ -3,7 +3,7 @@
 Open items from the December 6, 2026 move to GitHub Pages. Check this after the next
 morning's episode and tick items off as they are confirmed.
 
-## Waiting on Steven
+## Waiting on the listener
 
 - [ ] Listen for pronunciation problems in the am_michael voice (names in
       `tools/pronunciation.json` were approved with a different voice).
@@ -11,7 +11,7 @@ morning's episode and tick items off as they are confirmed.
 ## Options to consider
 
 - [ ] **Daily watchdog.** One permanent Claude scheduled task, around 6:15 a.m. Central, that
-      checks the day's episode is in the feed and tells Steven if it isn't (and ideally fixes or
+      checks the day's episode is in the feed and tells the listener if it isn't (and ideally fixes or
       republishes it). Covers the case where the 4:28 a.m. task never runs at all, which the
       task's own self-check can't catch. One standing automation, not one per day. Suggested by
       ChatGPT's review, December 6.
@@ -34,4 +34,4 @@ morning's episode and tick items off as they are confirmed.
 - [x] First episode on the new process (December 7): the 4:28 a.m. task pushed the briefing with
       no MP3, GitHub recorded 23.7 minutes in am_michael in under 5 minutes, passed the length
       check, and published it with 18 linked stories in the show notes.
-- [x] Pre-rewrite backup deleted after the successful December 7 episode, as Steven approved.
+- [x] Pre-rewrite backup deleted after the successful December 7 episode, as the listener approved.

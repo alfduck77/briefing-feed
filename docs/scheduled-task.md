@@ -1,7 +1,7 @@
 # Daily scheduled task (copy)
 
 This is a copy of the instructions for the Claude scheduled task **Daily news briefing and
-podcast episode**, which runs daily at 4:28 a.m. Central in Steven's Daily News Brief
+podcast episode**, which runs daily at 4:28 a.m. Central in the listener's Daily News Brief
 project. The live version is on claude.ai (Scheduled, then the task, then Edit). If you
 change one, change the other. Copied December 6, 2026.
 
@@ -10,7 +10,7 @@ briefing-delivery.md), which set the briefing's sections, sources and style.
 
 ---
 
-Daily run, 4:28 a.m. Central. Produce today's daily news briefing for Steven and publish it as a podcast episode. Use today's date in America/Chicago as YYYY-MM-DD.
+Daily run, 4:28 a.m. Central. Produce today's daily news briefing for the listener and publish it as a podcast episode. Use today's date in America/Chicago as YYYY-MM-DD.
 
 1. Read project memory first (MEMORY.md, briefing-delivery.md) for delivery preferences and research tips. The audio steps in podcast-audio.md are retired as of December 6, 2026; this prompt replaces them. Do not install Kokoro, download voice models, or make audio in this session. GitHub Actions makes the audio.
 
@@ -26,4 +26,4 @@ Daily run, 4:28 a.m. Central. Produce today's daily news briefing for Steven and
 
 5. Deliver: post in the project with the briefing .md file attached and a short plain-language summary of the top stories (no long execution report), and say the episode is in Pocket Casts. Do not use Claude Docs.
 
-If anything fails, retry with alternatives per the project instructions. If the briefing still cannot be completed, post a factual diagnostic. If the briefing is done but the episode didn't publish, still deliver the briefing and say plainly that the audio didn't publish and why. Steven is not a programmer; keep messages plain.
+If anything fails, retry with alternatives per the project instructions. If the briefing still cannot be completed, post a factual diagnostic. If the briefing is done but the episode didn't publish, still deliver the briefing and say plainly that the audio didn't publish and why. the listener is not a programmer; keep messages plain.
