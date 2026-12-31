@@ -26,12 +26,12 @@
   },
   "Houthi": {
     "phonemes": "hˈuθi",
-    "source": "Steven's request 2026-12-11 (HOO-thee / HOO-theez)",
-    "status": "Requested by Steven 2026-12-11; default misaki said HOW-thigh."
+    "source": "the listener's request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Requested by the listener 2026-12-11; default misaki said HOW-thigh."
   },
   "Houthis": {
     "phonemes": "hˈuθiz",
-    "source": "Steven's request 2026-12-11 (HOO-thee / HOO-theez)",
-    "status": "Requested by Steven 2026-12-11; default misaki said HOW-thighs."
+    "source": "the listener's request 2026-12-11 (HOO-thee / HOO-theez)",
+    "status": "Requested by the listener 2026-12-11; default misaki said HOW-thighs."
   }
 }
