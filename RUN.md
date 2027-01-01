@@ -43,7 +43,7 @@ quality-control checks in BRIEFING.md, including the markets reread and the spor
 ## 5. Publish
 
 1. Change only the files from steps 3 and 4. Never add MP3s or other audio files. Do not edit
-   BRIEFING.md, RUN.md, README.md, feed.xml, `tools/` or `.github/` during a daily run.
+   BRIEFING.md, RUN.md, README.md, feed.xml, show.json or `.github/` during a daily run.
 2. Commit everything in one commit and push to `main`. Retry network errors up to 4 times. If the push
    is rejected because `main` moved, pull, keep both changes, and push again.
 3. The push starts the **Publish Daily News Brief** workflow, which records the audio and publishes

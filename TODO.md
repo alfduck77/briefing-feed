@@ -3,7 +3,7 @@
 ## Open
 
 - [ ] Listen for pronunciation problems in the current voice. The names in
-      `tools/pronunciation.json` were first approved with a different voice.
+      the shared word list were first approved with a different voice.
 
 ## Options to consider
 

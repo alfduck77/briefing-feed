@@ -1,0 +1,13 @@
+{
+  "name": "Daily News Brief",
+  "description": "A private daily news briefing: markets, higher education, AI, the Royals and the Chiefs.",
+  "address": "https://alfduck77.github.io/briefing-feed",
+  "voice": "am_michael",
+  "words_per_minute": 140,
+  "publish_time": "05:00",
+  "episode_id": "briefing-{episode}",
+  "episode_title": "Daily News Briefing: {date}",
+  "opening": "This is your daily news briefing for {date}.",
+  "closing": "That's your briefing for today. Thanks for listening.",
+  "pauses": {"paragraph": 0.45, "story": 0.9, "section": 1.6}
+}
