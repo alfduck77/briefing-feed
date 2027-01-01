@@ -46,6 +46,7 @@ Sites change, so treat this as a starting point.
 - krmg.com (AP index closes), miltonbergedge.com/daily/DATE (sectors, movers), swissinfo.ch (Bloomberg overnight wrap), tickerspark.ai (regional Fed surveys) worked Dec 29.
 - post-gazette.com (AP closing story), global-view.com (overnight wrap, Bitcoin), actionforex.com (weekly calendar with consensus), investinglive.com (Fed previews) worked Dec 30; krmg.com and wtop.com failed.
 - closinglook.substack.com, eurasiabusinessnews.com, babypips.com recap and swissinfo.ch worked Dec 31; the Yahoo live blog's saved copy had pre-final closes.
+- stocktitan.net daily live page (closes, oil, 10-year, claims), pro.thestreet.com (VIX, sectors), el-fondo.com (gold settle and year), kelo.com (Reuters factbox) and admiralmarkets.com week-ahead worked Jan 1.
 - Blocked or failing: ctpost.com, usnews.com, wtop.com, bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
 
@@ -63,6 +64,7 @@ Sites change, so treat this as a starting point.
 - gvwire.com (Fresno colleges), aflcio.org (faculty contracts), reason.com/volokh (court rulings), theassemblync.com open.
 - mass.gov/audit (state audits of colleges), veteran.com and militarytimes.com (veterans law) open. ccdaily.com commentary opens.
 - ilga.gov (Illinois public acts), nscresearchcenter.org (enrollment) and vpm.org open.
+- thetexasdispatch.com (Texas colleges), theeduledger.com, kjzz.org and arxiv.org open.
 - Blocked: nature.com, tandfonline.com, link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
@@ -80,6 +82,7 @@ Sites change, so treat this as a starting point.
 - cyberinsider.com, chipdispatch.com and xda-developers.com open; wpnews.pro and digestai.news/week list the day's stories.
 - support.claude.com and anthropic.com/legal open; 9to5google.com, abc.net.au, scmp.com (excerpt) open.
 - Blocked: nbcnews.com, theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
+- aiweekly.co/ai-news-today (48-hour list with links), officechai.com, digitaltrends.com and thedefiant.io open; semafor.com is blocked.
 - Avoid: blog.tahababa.com (published false claims).
 
 ## Chiefs and NFL
@@ -104,6 +107,7 @@ Sites change, so treat this as a starting point.
 - playoffrace.com/nfl/chiefs (odds and scenarios) and si.com clinching scenarios (Monday) open; cbssports.com team injury page is current.
 - After Sunday games: rosterspin.com and atozsports.com/nfl-playoff-predictor update the same night (squawka and playoffpicture can lag); nerdsports.com box scores; sports.mynorthwest.com and kcra.com carry AP recaps; espn.co.uk/nfl/table/_/group/afc was current by early Monday.
 - chargers.com posts both teams' practice reports; sharpfootballanalysis.com has matchup stats; athlonsports.com opens.
+- chiefs.com weekly injury report article was current Jan 1; the Chargers site conflicted with it on Chiefs designations (Mahomes), so use the Chiefs page. Squawka team page copy can be weeks old; check its date.
 - Blocked: milehighreport.com, arrowheadpride.com, chiefs.com injury page (stale), fox4kc.com, other SB Nation team sites.
 
 ## Royals and MLB
