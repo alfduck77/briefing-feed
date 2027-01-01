@@ -9,8 +9,9 @@ the link can listen.
 
 ## Where everything lives
 
-Every rule for this podcast lives in this repository, each in exactly one file. To change a rule,
-change it here, in that one file, and nowhere else.
+Rules shared by every podcast are in [podcast-toolkit](https://github.com/alfduck77/podcast-toolkit).
+Everything particular to this show lives here, each rule in exactly one file. To change a rule,
+change it in that one file and nowhere else.
 
 | File | What it controls |
 | --- | --- |
@@ -18,7 +19,7 @@ change it here, in that one file, and nowhere else.
 | [RUN.md](RUN.md) | The morning production steps, written so any AI assistant can follow them. |
 | [notes/](notes/) | Research notes kept by the morning run: sources that work, recent stories, closing numbers. Facts only, never rules. |
 | `tools/publish.py` | Audio and feed settings: the voice (`VOICE`), how many episodes the feed keeps (`KEEP`), title and description. |
-| `tools/pronunciation.json` | Exact pronunciations for names and words. This is a copy of the shared list in the podcast-toolkit repository. It is the one exception to the rule above: change the shared list first, then copy the whole file here and to W-E-Pod. |
+| `tools/pronunciation.json` | Exact pronunciations for names and words. This is a backup copy. Each recording downloads the shared list from podcast-toolkit, and uses this copy only if that list can't be reached or has an error. Make changes in podcast-toolkit. |
 | `tools/make_script.py` | How written text becomes spoken text (numbers, money, acronyms). |
 | `episodes/` | Every episode's script (`.md`) and summary (`.txt`), kept permanently. |
 
