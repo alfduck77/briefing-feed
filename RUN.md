@@ -2,18 +2,21 @@
 
 These are the production steps for each day's episode. Any AI assistant can follow them. The content
 rules are in [BRIEFING.md](BRIEFING.md), and the audio and feed are described in [README.md](README.md).
-Nothing outside this repository adds rules. If a note, an earlier briefing or anything else conflicts
-with BRIEFING.md or this file, follow these files.
+The shared rules in [podcast-toolkit](https://github.com/alfduck77/podcast-toolkit) also apply to every
+episode. Nothing else adds rules. If a note, an earlier briefing or anything else conflicts with
+these files, follow these files.
 
 Use today's date in the America/Chicago time zone, written YYYY-MM-DD.
 
 ## 1. Read
 
 1. Read [BRIEFING.md](BRIEFING.md) in full.
-2. Read [notes/sources.md](notes/sources.md) (websites that work or are blocked) and
+2. Read RULES.md in the public repository https://github.com/alfduck77/podcast-toolkit in full. If it
+   can't be opened after a few tries, continue without it and say so in the report (step 7).
+3. Read [notes/sources.md](notes/sources.md) (websites that work or are blocked) and
    [notes/covered.md](notes/covered.md) (recent stories and closing numbers for percentage math).
    These are notes only. They never override BRIEFING.md.
-3. Do not copy the format of earlier briefings. Formats changed over time, and BRIEFING.md is current.
+4. Do not copy the format of earlier briefings. Formats changed over time, and BRIEFING.md is current.
 
 ## 2. Research and write
 
