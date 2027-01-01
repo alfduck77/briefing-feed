@@ -3,7 +3,7 @@
   "description": "A private daily news briefing: markets, higher education, AI, the Royals and the Chiefs.",
   "address": "https://alfduck77.github.io/briefing-feed",
   "voice": "am_michael",
-  "words_per_minute": 150,
+  "words_per_minute": 140,
   "publish_time": "05:00",
   "episode_id": "briefing-{episode}",
   "episode_title": "Daily News Briefing: {date}",
