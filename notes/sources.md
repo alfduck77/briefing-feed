@@ -47,6 +47,7 @@ Sites change, so treat this as a starting point.
 - post-gazette.com (AP closing story), global-view.com (overnight wrap, Bitcoin), actionforex.com (weekly calendar with consensus), investinglive.com (Fed previews) worked Dec 30; krmg.com and wtop.com failed.
 - closinglook.substack.com, eurasiabusinessnews.com, babypips.com recap and swissinfo.ch worked Dec 31; the Yahoo live blog's saved copy had pre-final closes.
 - stocktitan.net daily live page (closes, oil, 10-year, claims), pro.thestreet.com (VIX, sectors), el-fondo.com (gold settle and year), kelo.com (Reuters factbox) and admiralmarkets.com week-ahead worked Jan 1.
+- newsquawk.com analysis pages, iranintl.com live blog, investing.com (Reuters) and kptv.com (AP) worked for breaking Iran news Jan 2; cnn.com, nbcnews.com, france24.com and dallasnews.com are blocked.
 - Blocked or failing: ctpost.com, usnews.com, wtop.com, bloomberg.com, cnbc.com, apnews.com, morningstar, swingfolio, stockmarketwatch,
   investrade (often), marketalleys, nasdaq.com articles, benzinga (sometimes).
 
@@ -65,6 +66,7 @@ Sites change, so treat this as a starting point.
 - mass.gov/audit (state audits of colleges), veteran.com and militarytimes.com (veterans law) open. ccdaily.com commentary opens.
 - ilga.gov (Illinois public acts), nscresearchcenter.org (enrollment) and vpm.org open.
 - thetexasdispatch.com (Texas colleges), theeduledger.com, kjzz.org and arxiv.org open.
+- titleii.org and accessibility.build (ADA web rule and lawsuit), nber.org papers and digest open; baltimoresun.com is blocked.
 - Blocked: nature.com, tandfonline.com, link.springer.com, npr.org, chronicle.com newsletters, ed.gov releases (use a repost), usnews, edsource.
 
 ## AI and technology
@@ -83,6 +85,7 @@ Sites change, so treat this as a starting point.
 - support.claude.com and anthropic.com/legal open; 9to5google.com, abc.net.au, scmp.com (excerpt) open.
 - Blocked: nbcnews.com, theverge.com, washingtonpost, axios (sometimes), analyticsindiamag.
 - aiweekly.co/ai-news-today (48-hour list with links), officechai.com, digitaltrends.com and thedefiant.io open; semafor.com is blocked.
+- heyday.news, eigenradar.com (math claims), therecord.media and securityaffairs.com open; scientificamerican.com is blocked.
 - Avoid: blog.tahababa.com (published false claims).
 
 ## Chiefs and NFL
